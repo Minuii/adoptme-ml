@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 16:16 UTC by the scrape workflow._
+_Updated 2027-01-02 16:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 16:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 80,049 | 2027-01-02T16:16 |
-| elve | 53 | 117,863 | 2027-01-02T16:16 |
+| amvgg | 53 | 80,421 | 2027-01-02T16:26 |
+| elve | 53 | 118,546 | 2027-01-02T16:25 |
 
-## AMVGG completed trades: 266,290 total
+## AMVGG completed trades: 266,344 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,301 |
+| 2027-01-02 | 3,355 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 16:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:16 | **licycosmic**:  | **XSad_CharaX**:  |
-| 16:16 | **itz_sofia0014**:  | **kingfromswedenbab**:  |
-| 16:16 | **JaxlshO**:  | **BibiankaH0211**:  |
-| 16:16 | **adoptme_puncepai**:  | **knaf_198**:  |
-| 16:16 | **Zuminkikiki**:  | **hooop000**:  |
-| 16:16 | **fwinnv**:  | **Lizzosugai**:  |
-| 16:16 | **brohellothisisnice**:  | **hwangskkami**:  |
-| 16:16 | **simbalove310**:  | **ivanps99**:  |
-| 16:16 | **missy_Artz**:  | **thyrrone1**:  |
-| 16:16 | **rainthatxx**:  | **Yakkuji**:  |
-| 16:16 | **RosalinaUwU200**:  | **bears_loveme**:  |
-| 16:16 | **rare26500**:  | **AnaPularista**:  |
-| 16:16 | **atweakk**:  | **ehdgu_rx2**:  |
-| 16:16 | **tarrace_house**:  | **albina_52uwu**:  |
-| 16:16 | **77iixll**:  | **Venochka08**:  |
+| 16:26 | **amvggholder**:  | **maddy_maee08**:  |
+| 16:26 | **auntiexleah**:  | **Sonya73p**:  |
+| 16:26 | **onyx11414**:  | **purinmym3ow**:  |
+| 16:26 | **1_mHeart**:  | **kiraaqqw**:  |
+| 16:26 | **L0V3L1MXTTY**:  | **HamFam1090**:  |
+| 16:26 | **Amy_lee1239**:  | **AdoraesAltAccount**:  |
+| 16:26 | **Cupidschokehold5**:  | **Doggylovertucker**:  |
+| 16:26 | **teachmespinjitzu**:  | **ILOOOVEEEEBELLY303**:  |
+| 16:26 | **Ldshadowleopard2**:  | **Yliya231010**:  |
+| 16:26 | **aqwrty9**:  | **Mx1shu**:  |
+| 16:26 | **megaicyporcupine**:  | **Will0w_LIGHT2021**:  |
+| 16:26 | **guebocioconsal**:  | **sigmaizzmailovvvv2**:  |
+| 16:26 | **muniradypa**:  | **Beutexbenzz**:  |
+| 16:26 | **Valzynxx**:  | **kiraaqqw**:  |
+| 16:26 | **sveonghyeon**:  | **You_ugly12389**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
