@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 19:46 UTC by the scrape workflow._
+_Updated 2027-01-02 19:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 19:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 87,396 | 2027-01-02T19:45 |
-| elve | 53 | 128,748 | 2027-01-02T19:46 |
+| amvgg | 53 | 87,760 | 2027-01-02T19:56 |
+| elve | 53 | 129,452 | 2027-01-02T19:55 |
 
-## AMVGG completed trades: 267,339 total
+## AMVGG completed trades: 267,408 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,350 |
+| 2027-01-02 | 4,419 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 19:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:41 | **Hannah_MI989**:  | **gag_gaag**:  |
-| 19:41 | **002COVE**:  | **poor_torich0076**:  |
-| 19:41 | **tamednleashed**:  | **xxPoorToRichBebxx**:  |
-| 19:41 | **vlados_krash**:  | **lipwixls**:  |
-| 19:41 | **Yorren_N**:  | **qw_wq20**:  |
-| 19:41 | **80kpryanikov1**:  | **Fox2Fi**:  |
-| 19:41 | **ogNxmo**:  | **KeimoKaiAlr**:  |
-| 19:41 | **KnifeonKeys**:  | **KeimoKaiAlr**:  |
-| 19:41 | **abdoosaad**:  | **elvqann**:  |
-| 19:41 | **Steylersman**:  | **tyviull**:  |
-| 19:41 | **pedroleopl1238**:  | **christopherfransisls**:  |
-| 19:41 | **cjut1i**:  | **katosika124**:  |
-| 19:41 | **NastyaMillkk**:  | **Mariyansofi**:  |
-| 19:41 | **byanncat123**:  | **Thexsunken_soulx**:  |
-| 19:41 | **Katerina_00972**:  | **divineproblem**:  |
+| 19:56 | **muniradypa**:  | **jejejrfdrdv**:  |
+| 19:56 | **fawnforestspring**:  | **plwusheen**:  |
+| 19:56 | **jimenita7896321**:  | **iqitotoru**:  |
+| 19:56 | **Destellosolarhz**:  | **missy_Artz**:  |
+| 19:56 | **vitoriaschw**:  | **ameyyass**:  |
+| 19:56 | **vitoriaschw**:  | **zxcCAXAPOK1337**:  |
+| 19:56 | **ethixws**:  | **poortorichday32**:  |
+| 19:56 | **koraaa43**:  | **flora_Love8**:  |
+| 19:56 | **Valopraa01**:  | **sigmaizzmailovvvv2**:  |
+| 19:56 | **Robinesmino**:  | **S0ul_kiss0**:  |
+| 19:56 | **GioR7z**:  | **Roblokx10298**:  |
+| 19:56 | **bacconehair56**:  | **IavaxIush**:  |
+| 19:56 | **TradewithSR**:  | **Keswdddeee**:  |
+| 19:56 | **Ambzeggygrowagarden**:  | **vitoriaschw**:  |
+| 19:56 | **picckles957**:  | **lillyfaithhh**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
