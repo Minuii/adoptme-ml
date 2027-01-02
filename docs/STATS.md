@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 11:31 UTC by the scrape workflow._
+_Updated 2027-01-02 11:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 11:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 70,546 | 2027-01-02T11:30 |
-| elve | 53 | 104,602 | 2027-01-02T11:31 |
+| amvgg | 53 | 70,840 | 2027-01-02T11:41 |
+| elve | 53 | 105,106 | 2027-01-02T11:40 |
 
-## AMVGG completed trades: 265,181 total
+## AMVGG completed trades: 265,213 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,192 |
+| 2027-01-02 | 2,224 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 11:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:30 | **Addmymainpls2332**:  | **Zolombo7**:  |
-| 11:30 | **Ladyromijuri**:  | **Caxapok_12345564**:  |
-| 11:30 | **syzvki**:  | **Fan_iNoobasya**:  |
-| 11:30 | **ZzzTrades7**:  | **L_person21**:  |
-| 11:30 | **Caveenx**:  | **Azamiscrt**:  |
-| 11:30 | **surwzz**:  | **itz_mebabyhi**:  |
-| 11:30 | **kayatplsnoawitforme**:  | **mushromsubstrate**:  |
-| 11:30 | **PixiePawsTrade**:  | **Deinabiluana**:  |
-| 11:30 | **CloakClover8169**:  | **amazon_duckhead**:  |
-| 11:30 | **tirubolapizza33**:  | **carrrrlaaaa9**:  |
-| 11:30 | **rikiiuniverse**:  | **rb_feel**:  |
-| 11:30 | **sveonghyeon**:  | **DeWoChKa_2282280**:  |
-| 11:30 | **MainInMyFriendList**:  | **i6so1**:  |
-| 11:30 | **hunterwarrior378**:  | **Tal_Kazman**:  |
-| 11:30 | **Artyrtik_GG**:  | **Tal_Kazman**:  |
+| 11:41 | **doctor_lomm**:  | **RealVeronnisaa**:  |
+| 11:41 | **PrincessA1496**:  | **0mikaxyuu0**:  |
+| 11:41 | **Tusk_xxd**:  | **vika777120**:  |
+| 11:41 | **alinebloos**:  | **ciwobae**:  |
+| 11:41 | **kolbasca_top**:  | **hannibalspreo**:  |
+| 11:41 | **Sofiyee7**:  | **anutik_awesome**:  |
+| 11:41 | **TradewithSR**:  | **CahayaTimurBarat**:  |
+| 11:41 | **Paisley50AriaQuestTV**:  | **SweetJunjun20**:  |
+| 11:41 | **sharmine_langs**:  | **adohwa_3**:  |
+| 11:41 | **Hrohen2**:  | **Oksanka346**:  |
+| 11:41 | **kissofwoe**:  | **llioed30**:  |
+| 11:41 | **mushromsubstrate**:  | **rocky91353**:  |
+| 11:41 | **Selma5510**:  | **mushromsubstrate**:  |
+| 11:41 | **Death_Gun1432**:  | **katosika124**:  |
+| 11:41 | **sereinithea**:  | **talliqt**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
