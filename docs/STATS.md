@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 18:26 UTC by the scrape workflow._
+_Updated 2027-01-02 18:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 18:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 84,590 | 2027-01-02T18:26 |
-| elve | 53 | 124,648 | 2027-01-02T18:25 |
+| amvgg | 53 | 84,785 | 2027-01-02T18:31 |
+| elve | 53 | 124,704 | 2027-01-02T18:31 |
 
-## AMVGG completed trades: 266,941 total
+## AMVGG completed trades: 266,969 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,952 |
+| 2027-01-02 | 3,980 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 18:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:26 | **lizzylvscupcakes**:  | **12kyanni12k**:  |
-| 18:26 | **Robinesmino**:  | **XzFoxC4CrazeMzX**:  |
-| 18:26 | **iivadx**:  | **XzFoxC4CrazeMzX**:  |
-| 18:26 | **Nik6329c**:  | **1Thebigbossboy**:  |
-| 18:26 | **roykingoftheworld**:  | **Po_1ka**:  |
-| 18:26 | **jj1vely**:  | **Juandre10**:  |
-| 18:26 | **lulilula_1lovu**:  | **happyoctopusgirl**:  |
-| 18:26 | **lulilula_1lovu**:  | **labosss782**:  |
-| 18:26 | **Sksisisisiskskjssja**:  | **melynagamer3**:  |
-| 18:26 | **aestumi**:  | **yeooooochii**:  |
-| 18:26 | **Lenyasbackup**:  | **historicalsins**:  |
-| 18:26 | **Ira_20086**:  | **kolbasca_top**:  |
-| 18:26 | **Cheeselebronjaymes**:  | **JenAYshin_podpischik**:  |
-| 18:26 | **tjnymatcha**:  | **kaibodydump**:  |
-| 18:26 | **Saji_Ls**:  | **6vynix**:  |
+| 18:31 | **DuckyMuffinz**:  | **Parrot_chanUwU**:  |
+| 18:31 | **Masha231391**:  | **Kerim2010game**:  |
+| 18:31 | **Gabi_armyeblink**:  | **Catcik_UA**:  |
+| 18:31 | **adoptmeuser2747482**:  | **Imned0n**:  |
+| 18:31 | **nfrlilly**:  | **Stacy_bunnii**:  |
+| 18:31 | **Robinesmino**:  | **hrghhhg2**:  |
+| 18:31 | **teachmespinjitzu**:  | **nutella_suchti16**:  |
+| 18:31 | **nafilow**:  | **v4lhrtt**:  |
+| 18:31 | **Dwlliespaw**:  | **Bl00di3d_canines**:  |
+| 18:31 | **Starlight_ZolsGirl**:  | **Lyubow321**:  |
+| 18:31 | **Stopan820**:  | **krabik_514**:  |
+| 18:31 | **manucraftyt01tina**:  | **anx_209**:  |
+| 18:31 | **manucraftyt01tina**:  | **AbigailLightSpark201**:  |
+| 18:31 | **Ami_IAN3**:  | **sought_aft3r**:  |
+| 18:31 | **taysfl**:  | **NikitaPypik11**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
