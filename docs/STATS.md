@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 16:46 UTC by the scrape workflow._
+_Updated 2027-01-02 16:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 16:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 81,143 | 2027-01-02T16:45 |
-| elve | 53 | 119,390 | 2027-01-02T16:46 |
+| amvgg | 53 | 81,474 | 2027-01-02T16:56 |
+| elve | 53 | 120,154 | 2027-01-02T16:55 |
 
-## AMVGG completed trades: 266,437 total
+## AMVGG completed trades: 266,505 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,448 |
+| 2027-01-02 | 3,516 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 16:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:41 | **baroda_29**:  | **LevelMisisAnastasiya**:  |
-| 16:41 | **Lucky_VORTEX201819**:  | **katxyria**:  |
-| 16:41 | **baroda_29**:  | **Artemis63747**:  |
-| 16:41 | **xxX_LunaxxxX00**:  | **sunday0_01**:  |
-| 16:41 | **baroda_29**:  | **ariestriaa516**:  |
-| 16:41 | **OPlegend08**:  | **FliixisTir3d**:  |
-| 16:41 | **ugor1985**:  | **arturloginov4563**:  |
-| 16:41 | **roykingoftheworld**:  | **PhD_Morpheus**:  |
-| 16:41 | **streylla**:  | **ugl4st3phan**:  |
-| 16:41 | **flower_1851**:  | **sigmaizzmailovvvv2**:  |
-| 16:41 | **ezgizemfan23**:  | **weom277**:  |
-| 16:41 | **xdollysorrow_izzyx5x**:  | **caxap_rumi**:  |
-| 16:41 | **m4j3st1c_z3r1**:  | **Chiki_cou**:  |
-| 16:41 | **Mikasa_Ackerman385**:  | **FishyBloxYT2_0**:  |
-| 16:41 | **katxyria**:  | **carlostrain122**:  |
+| 16:56 | **Janzirra**:  | **ruralurbanmigration**:  |
+| 16:56 | **TMDung20**:  | **CukiekawaiiYT**:  |
+| 16:56 | **Say0ri_oo**:  | **qxkeiskio**:  |
+| 16:56 | **Hubxciak**:  | **123quavk**:  |
+| 16:56 | **Lipton_cats6**:  | **ezgizemfan23**:  |
+| 16:56 | **chase_ufficial1**:  | **Tal_Kazman**:  |
+| 16:56 | **SnowChannel_yt**:  | **Tal_Kazman**:  |
+| 16:56 | **OlsbySkog_314**:  | **TheAnnabelleplay0416**:  |
+| 16:56 | **Po_1ka**:  | **TheAnnabelleplay0416**:  |
+| 16:56 | **mysja8891**:  | **pixiemaay_9**:  |
+| 16:56 | **RainsoHandsome091003**:  | **qzeifnx_1**:  |
+| 16:56 | **KittysMinzis0078**:  | **Kishissa**:  |
+| 16:56 | **itsGabriel_lucky682**:  | **1SunHee1**:  |
+| 16:56 | **mateofelisunu**:  | **jagoangag14**:  |
+| 16:56 | **jrlap53**:  | **SupremeMel28**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
