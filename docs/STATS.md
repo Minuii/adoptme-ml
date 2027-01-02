@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 09:16 UTC by the scrape workflow._
+_Updated 2027-01-02 09:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 09:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 66,294 | 2027-01-02T09:15 |
-| elve | 53 | 98,046 | 2027-01-02T09:16 |
+| amvgg | 53 | 66,621 | 2027-01-02T09:25 |
+| elve | 53 | 98,685 | 2027-01-02T09:25 |
 
-## AMVGG completed trades: 264,732 total
+## AMVGG completed trades: 264,782 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,743 |
+| 2027-01-02 | 1,793 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 09:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 09:15 | **P_PopqT**:  | **llioed30**:  |
-| 09:15 | **deathhrosee**:  | **Elmasinsano_392**:  |
-| 09:15 | **Ana_Thereza7**:  | **yokitten0**:  |
-| 09:15 | **Flyjenta**:  | **minchi606**:  |
-| 09:15 | **florence_23111**:  | **caxarok_ponosik52**:  |
-| 09:15 | **Noob12368f**:  | **archie_290**:  |
-| 09:11 | **realacckeira8v**:  | **ArtisanalApple**:  |
-| 09:11 | **l1lvcss**:  | **Polina1346787**:  |
-| 09:11 | **cannibalyard**:  | **katxyria**:  |
-| 09:11 | **TMDung20**:  | **Avokado_MECSI**:  |
-| 09:11 | **ZGraysonMaxFoxs**:  | **simka5998**:  |
-| 09:11 | **clalouetciedh**:  | **zhaidsito8**:  |
-| 09:11 | **vrtualreaper**:  | **supermiguel101010**:  |
-| 09:11 | **Xv_re**:  | **yueraoura**:  |
-| 09:11 | **02_Hxl**:  | **5nudkr1m**:  |
+| 09:25 | **xkikiDi3reaperx**:  | **004FAscend004**:  |
+| 09:25 | **florence_23111**:  | **oh_eql**:  |
+| 09:25 | **jaceisdabest1012**:  | **silvergrillx**:  |
+| 09:25 | **ZGraysonMaxFoxs**:  | **Engu0129**:  |
+| 09:25 | **Eliza_WaY12**:  | **Yumi_Rose8**:  |
+| 09:25 | **serspect**:  | **knaf_198**:  |
+| 09:25 | **Ririz_Paiza**:  | **oh_eql**:  |
+| 09:25 | **Ma_ngo15**:  | **flower_1851**:  |
+| 09:25 | **GustyClod6115**:  | **ripindra350**:  |
+| 09:25 | **Kailaffie**:  | **VITTOBUG1**:  |
+| 09:25 | **w0onlll**:  | **Sunfl0werBee17**:  |
+| 09:25 | **MENCHAY11**:  | **cuteland114**:  |
+| 09:25 | **jeangot19**:  | **kirschchenHD**:  |
+| 09:25 | **yamahalmao**:  | **Dilka_sigma42**:  |
+| 09:25 | **stuujkk**:  | **Fix00_5**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
