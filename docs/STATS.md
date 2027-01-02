@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 15:16 UTC by the scrape workflow._
+_Updated 2027-01-02 15:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 15:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 78,008 | 2027-01-02T15:15 |
-| elve | 53 | 114,688 | 2027-01-02T15:16 |
+| amvgg | 53 | 78,318 | 2027-01-02T15:26 |
+| elve | 53 | 115,400 | 2027-01-02T15:25 |
 
-## AMVGG completed trades: 266,004 total
+## AMVGG completed trades: 266,031 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,015 |
+| 2027-01-02 | 3,042 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 15:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:15 | **heltobrex**:  | **Isevyra**:  |
-| 15:15 | **artemihhx**:  | **Doggylovertucker**:  |
-| 15:15 | **2i2al**:  | **Tolsti131**:  |
-| 15:15 | **V4mp_1respitt**:  | **2i2al**:  |
-| 15:15 | **iamnotvanzzz**:  | **tigerriel12**:  |
-| 15:15 | **donnotinteract**:  | **any_del1**:  |
-| 15:15 | **River7812017**:  | **101DIlqn**:  |
-| 15:15 | **Gamerqueen1255**:  | **scr_6am**:  |
-| 15:15 | **sweet_blxssomtree**:  | **polopolopilaes**:  |
-| 15:15 | **Siredkatty**:  | **savhrtlocket**:  |
-| 15:15 | **545364536vc**:  | **Tal_Kazman**:  |
-| 15:15 | **12kyanni12k**:  | **altothirdacc**:  |
-| 15:15 | **syavcas**:  | **kajaterezka**:  |
-| 15:15 | **Nastikstanos_2018**:  | **02_Hxl**:  |
-| 15:15 | **sigm1_1488**:  | **UwU11ks**:  |
+| 15:26 | **KsuKsuVzlomali**:  | **Aversa2012**:  |
+| 15:26 | **Dontrymeomm**:  | **ulxtraviolence**:  |
+| 15:26 | **tjnymatcha**:  | **Aplicator312**:  |
+| 15:26 | **MOSHIII223**:  | **Antoninka_xv110**:  |
+| 15:26 | **heartofsorr0w**:  | **Kel2oppy**:  |
+| 15:26 | **henrissy0**:  | **bad_boss1235**:  |
+| 15:26 | **amvggacc33**:  | **TR0PICSXROSI**:  |
+| 15:26 | **epvshka**:  | **Siren_AriaBlaze**:  |
+| 15:26 | **opkvbdw**:  | **iuniblak0**:  |
+| 15:26 | **SparkleHusky12**:  | **Ninayams**:  |
+| 15:26 | **KleopatraSug**:  | **FrostClub5**:  |
+| 15:26 | **darz876**:  | **02_Hxl**:  |
+| 15:26 | **avqrly**:  | **curomi3413**:  |
+| 15:26 | **syavcas**:  | **kajaterezka**:  |
+| 15:26 | **Azamiscrt**:  | **HOCOKKU**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
