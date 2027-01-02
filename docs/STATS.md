@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 11:46 UTC by the scrape workflow._
+_Updated 2027-01-02 11:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 11:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 71,008 | 2027-01-02T11:45 |
-| elve | 53 | 105,166 | 2027-01-02T11:46 |
+| amvgg | 53 | 71,336 | 2027-01-02T11:55 |
+| elve | 53 | 105,747 | 2027-01-02T11:55 |
 
-## AMVGG completed trades: 265,220 total
+## AMVGG completed trades: 265,252 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,231 |
+| 2027-01-02 | 2,263 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 11:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:45 | **Sunset_Honeyz**:  | **Manga11998**:  |
-| 11:45 | **raizeen_vt**:  | **LLDoNiL**:  |
-| 11:45 | **caxarok_ponosik52**:  | **cookieuxblox**:  |
-| 11:45 | **silentsaphiresnake**:  | **DVSeyb**:  |
-| 11:45 | **tugfkgdtif**:  | **ItsmeOhChanwoo**:  |
-| 11:45 | **lera_liv240**:  | **dnaiisturn**:  |
-| 11:45 | **NURSAUKZ**:  | **CAXAPOK_bvd**:  |
-| 11:41 | **doctor_lomm**:  | **RealVeronnisaa**:  |
-| 11:41 | **PrincessA1496**:  | **0mikaxyuu0**:  |
-| 11:41 | **Tusk_xxd**:  | **vika777120**:  |
-| 11:41 | **alinebloos**:  | **ciwobae**:  |
-| 11:41 | **kolbasca_top**:  | **hannibalspreo**:  |
-| 11:41 | **Sofiyee7**:  | **anutik_awesome**:  |
-| 11:41 | **TradewithSR**:  | **CahayaTimurBarat**:  |
-| 11:41 | **Paisley50AriaQuestTV**:  | **SweetJunjun20**:  |
+| 11:55 | **Dazzling_hazel**:  | **rb_feel**:  |
+| 11:55 | **muniradypa**:  | **robloxblack_off**:  |
+| 11:55 | **S30L_Y1WON**:  | **ThatMossyLog**:  |
+| 11:55 | **Tyyyyy_tyy1**:  | **Cdg91400**:  |
+| 11:55 | **Tyyyyy_tyy1**:  | **Cdg91400**:  |
+| 11:55 | **ZapotLuckya1364**:  | **ilovemymumxoxo**:  |
+| 11:55 | **Avue_203**:  | **Unicorn571Pro**:  |
+| 11:55 | **Azamiscrt**:  | **09tz7**:  |
+| 11:55 | **qtdrrs**:  | **ilovemymumxoxo**:  |
+| 11:55 | **zyl0ttie_0rr**:  | **gggpppgggppp1**:  |
+| 11:51 | **gabandgel21**:  | **fayeandwho**:  |
+| 11:51 | **GhostStinksLikePoo**:  | **sheistherealqueen7**:  |
+| 11:51 | **Maty575ayk**:  | **PANTERASED1**:  |
+| 11:51 | **Brooklyn13177**:  | **caIlowpup**:  |
+| 11:51 | **whatt0946**:  | **Tyyyyy_tyy1**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
