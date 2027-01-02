@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 17:01 UTC by the scrape workflow._
+_Updated 2027-01-02 17:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 17:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 81,653 | 2027-01-02T17:01 |
-| elve | 53 | 120,234 | 2027-01-02T17:01 |
+| amvgg | 53 | 81,981 | 2027-01-02T17:11 |
+| elve | 53 | 120,873 | 2027-01-02T17:10 |
 
-## AMVGG completed trades: 266,522 total
+## AMVGG completed trades: 266,566 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,533 |
+| 2027-01-02 | 3,577 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 17:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 17:01 | **crnzqn**:  | **TOXVeiI**:  |
-| 17:01 | **KarynaD8**:  | **fitt04_08**:  |
-| 17:01 | **auntiexleah**:  | **theyfw1mmy**:  |
-| 17:01 | **rx09338**:  | **crnzqn**:  |
-| 17:01 | **colicfo**:  | **Kamilla_milk045**:  |
-| 17:01 | **Will0w_LIGHT2021**:  | **auntiexleah**:  |
-| 17:01 | **angelhellololl**:  | **idontknowman981**:  |
-| 17:01 | **Preppy_malsie**:  | **Tal_Kazman**:  |
-| 17:01 | **luvyerh**:  | **Sigma_047706**:  |
-| 17:01 | **Thorniquelis**:  | **silly_goose12197**:  |
-| 17:01 | **MegaPoslaTV**:  | **cutielavv**:  |
-| 17:01 | **ss2kura**:  | **agyhxttrxp3**:  |
-| 17:01 | **CloudAMs**:  | **q_xqwer**:  |
-| 17:01 | **lilacjabl**:  | **hxcrtw1**:  |
-| 17:01 | **BabyBacon_PoorSad**:  | **xazinkarofl**:  |
+| 17:11 | **sss0und**:  | **pudimd_echocolate**:  |
+| 17:11 | **Opalbine12345**:  | **Regrowi**:  |
+| 17:11 | **cutezxnat**:  | **Valenchdd2**:  |
+| 17:11 | **Compte_secours563**:  | **llioed30**:  |
+| 17:11 | **ghxstlillies**:  | **foreverredsox1**:  |
+| 17:11 | **itsGabriel_lucky682**:  | **1nickibella1**:  |
+| 17:11 | **kiraaqqw**:  | **TrustbotMM2784**:  |
+| 17:11 | **KotMonster7**:  | **silly_goose12197**:  |
+| 17:11 | **I1Brian1I**:  | **deidara_saijo28**:  |
+| 17:11 | **dopojdho1234**:  | **Bell_09199**:  |
+| 17:11 | **sleepin9irl**:  | **artemihhx**:  |
+| 17:06 | **t0ri1xxil3**:  | **Bluberry040**:  |
+| 17:06 | **adoptme_puncepai**:  | **bisogoj**:  |
+| 17:06 | **nnoixz**:  | **babykosikulot1122**:  |
+| 17:06 | **XPrettyGAL20**:  | **Kerim2010game**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
