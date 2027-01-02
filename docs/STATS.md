@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 15:31 UTC by the scrape workflow._
+_Updated 2027-01-02 15:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 15:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 78,473 | 2027-01-02T15:31 |
-| elve | 53 | 115,486 | 2027-01-02T15:31 |
+| amvgg | 53 | 78,812 | 2027-01-02T15:41 |
+| elve | 53 | 116,284 | 2027-01-02T15:40 |
 
-## AMVGG completed trades: 266,060 total
+## AMVGG completed trades: 266,096 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,071 |
+| 2027-01-02 | 3,107 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 15:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:31 | **mysja8891**:  | **likittiek**:  |
-| 15:31 | **Safari_Slushie**:  | **0Neizvestnost0**:  |
-| 15:31 | **zakytakynooob**:  | **Lisfps123**:  |
-| 15:31 | **xmikaeq**:  | **M4rstr0picsx0**:  |
-| 15:31 | **ljwempire777**:  | **M4rstr0picsx0**:  |
-| 15:31 | **jannahissoswaggy**:  | **svetap112233**:  |
-| 15:31 | **TheGamerNoob555Xd**:  | **HaramiHUN**:  |
-| 15:31 | **syavcas**:  | **kajaterezka**:  |
-| 15:31 | **Timurxcnh**:  | **Yaguer10**:  |
-| 15:31 | **zoe_italiania**:  | **fd43730**:  |
-| 15:31 | **natalli7a**:  | **Babielily1**:  |
-| 15:31 | **zoe_italiania**:  | **sunday0_01**:  |
-| 15:31 | **Astral_Knight3**:  | **nabi_tci**:  |
-| 15:31 | **Ohkayii**:  | **Siren_AriaBlaze**:  |
-| 15:31 | **yeetimaheadout7**:  | **corruptedbyIove**:  |
+| 15:41 | **ajdij39wq8d**:  | **polya3589**:  |
+| 15:41 | **svetap112233**:  | **Unicorn571Pro**:  |
+| 15:41 | **ZasminaKazonn**:  | **MagiaTodo3457**:  |
+| 15:41 | **csengaaaa**:  | **Upbeat5674_alt2**:  |
+| 15:41 | **Death_Gun1432**:  | **Ayayayyasab**:  |
+| 15:41 | **02_Hxl**:  | **Kyklallol**:  |
+| 15:41 | **dinner_bfisher568**:  | **aaron_ryy**:  |
+| 15:41 | **jannahissoswaggy**:  | **vivicacke17**:  |
+| 15:41 | **lookingforuse800**:  | **gjatasab**:  |
+| 15:41 | **Upbeat5674_alt2**:  | **Sweet_Butter1049**:  |
+| 15:41 | **Yasaas13**:  | **wjstnfus**:  |
+| 15:41 | **1w1kulka1w1**:  | **AsherUwUCloe**:  |
+| 15:36 | **Mylov0_0**:  | **YakubisoSon**:  |
+| 15:36 | **Simounmaelstrom**:  | **ashleydumpVv**:  |
+| 15:36 | **Not_livi27**:  | **historicaldiamond101**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
