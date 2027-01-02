@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 04:41 UTC by the scrape workflow._
+_Updated 2027-01-02 04:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 04:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 57,515 | 2027-01-02T04:41 |
-| elve | 53 | 84,944 | 2027-01-02T04:40 |
+| amvgg | 53 | 57,689 | 2027-01-02T04:45 |
+| elve | 53 | 85,016 | 2027-01-02T04:46 |
 
-## AMVGG completed trades: 263,935 total
+## AMVGG completed trades: 263,952 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 946 |
+| 2027-01-02 | 963 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 04:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:36 | **zS9Ou**: Chihuahua | **Ihrtz_angel**: Christmas Pudding House |
-| 04:36 | **AMAZINGPOWERFUL456**: Ice Wolf (NFR) | **manucraftyt01tina**: Strawberry Hatchlings |
-| 04:36 | **RILEYxXcutegamer**: Ride-A-Pet Potion ×4 | **Kipstorm1206**: Scarebear (N) |
-| 04:36 | **NariMarryMee**: Lava Wolf (R) | **002COVE**: Cake Friend ×2 |
-| 04:36 | **luvliehanni**: Snowshoe Hare (M) | **comlag_225**: Ride-A-Pet Potion |
-| 04:36 | **Anime_Fan244298**: Snowy Bear (M), Tree Frog (M) | **sageslays2009**: Ride-A-Pet Potion |
-| 04:36 | **Qu33nDQCrimsonO19932**: Snowy Walrus (M) | **sageslays2009**: Ride-A-Pet Potion |
-| 04:36 | **komplicated1**: Strawberry Tortle (FR), Aurelicorn (N) | **ariitzuu**: Goose (FR) |
-| 04:36 | **B0ws4lizzy**: Rainbow Stroller, Goldhorn | **xrikq3**: Pet Handler Pro Certificate |
-| 04:36 | **finezipam**: Dracula Fish, Gecko, Mistletroll, Beaver, Beluga Whale, Bison, Blue Whale, Boohoo, Frogspawn, Ghost Wolf, Ice Cube, Irish Setter, Jiggly Jerboa, Mole | **Ikbeneenaap18**: Ride-A-Pet Potion |
-| 04:36 | **soonki_0325**: Matcha Cat | **florence_23111**: Panda (R), Puptune (N), French Bulldog, Brown Springer Spaniel, Royal Palace Spaniel, Harp Seal |
-| 04:36 | **INeverrCap**: Ring-Tailed Lemur | **Xxxxashhhh**: Ride-A-Pet Potion ×4 |
-| 04:36 | **beIIahttp**: Shark Puppy (MFR), Aurora Fox (MFR), Siamese Cat (MFR), Balloon Unicorn (FR), Candicorn, Unicorn Horn, 2022 Birthday Cake | **kdkejwjsjd**: Balloon Unicorn (NFR) |
-| 04:36 | **aloiv484**: Ride-A-Pet Potion ×4 | **Yiju0225**: Groundhog |
-| 04:36 | **blanca_19027**: Papa Moose | **bypalmas**: Ride-A-Pet Potion ×6 |
+| 04:45 | **silly_goose12197**: Ride-A-Pet Potion ×6 | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×3 |
+| 04:45 | **tarrace_house**: Rubber Ducky Box ×18 | **poteryalakk_denchick**: Ride-A-Pet Potion |
+| 04:45 | **PARAZITKA14888**: Ride-A-Pet Potion | **Diana6252**: River, Pistachio |
+| 04:45 | **xXhawa_xX**: Hare | **Glitteryrobot**: Moon Rabbit, Pudding Cat ×3, Tarsier ×2, Summer Walrus, Bat |
+| 04:45 | **C0okie_girl08**: Gingerbread Mansion, Ride-A-Pet Potion, Snowshoe Hare (N), Reindeer Dragon, Huntsman Robin, Purrowl, Clockwork Mouse (N), Fairytale Egg ×11 | **Itspinkiepiniealixa**: Fly-A-Pet Potion |
+| 04:45 | **sveonghyeon**: Reindeer Dragon ×17, Royal Egg | **3vekz**: Ride-A-Pet Potion |
+| 04:45 | **Yiju0225**: Glacier Kitsune | **CuentaFake_84**: Ride-A-Pet Potion ×3 |
+| 04:45 | **rastafarismo10**: Aurelicorn (NFR), Ram (NFR), Harp Seal (MFR), Candicorn (FR) ×3, Strawberry Hatchlings ×5, Strawberry Hatchlings (R), Chihuahua (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **mewcin**: Owl (FR) |
+| 04:45 | **sought_aft3r**: Sheeeeep (MFR), Unicorn Horn, Fly-A-Pet Potion, Sea Turtle (M), Ghost (M), Silly Duck, Ride-A-Pet Potion | **Urf4v_earthling**: Mini Pig (NFR) |
+| 04:45 | **E_mmaCrystal3004**: Ride-A-Pet Potion ×3 | **c4tissi**: Pupcake (NR) |
+| 04:45 | **Iaeko**: Cotton Candy Hat | **toegang3**: Ride-A-Pet Potion |
+| 04:45 | **0jovan01**: Aurelicorn (R), Wing Trunk Car | **A78_J**: Strawberry Hatchlings (R) |
+| 04:45 | **shailalovesjesus**: Chocolate Dutch Guinea Pig, Peacock | **pyonyo1130**: Ride-A-Pet Potion ×2 |
+| 04:45 | **codasty15**: Strawberry Hatchlings (FR), Froggy Stroller | **Anxiety20067**: Ride-A-Pet Potion ×9 |
+| 04:45 | **cwutiiestars**: Red Panda Ducky (M) | **JewelledHeart**: Reindeer Dragon ×4 |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
