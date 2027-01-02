@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 18:11 UTC by the scrape workflow._
+_Updated 2027-01-02 18:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 18:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 84,058 | 2027-01-02T18:11 |
-| elve | 53 | 123,810 | 2027-01-02T18:10 |
+| amvgg | 53 | 84,232 | 2027-01-02T18:16 |
+| elve | 53 | 123,836 | 2027-01-02T18:16 |
 
-## AMVGG completed trades: 266,868 total
+## AMVGG completed trades: 266,872 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,879 |
+| 2027-01-02 | 3,883 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,10 @@ _Updated 2027-01-02 18:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 18:16 | **slayqueenslay_10**:  | **129x956**:  |
+| 18:16 | **Paipapaprapaa**:  | **eluvsiii**:  |
+| 18:16 | **WaguriMywaifu1**:  | **autumn_blossommmm**:  |
+| 18:16 | **Mimie_Cool**:  | **starlight_shimmers2**:  |
 | 18:11 | **Campepsy**:  | **nabozari112**:  |
 | 18:11 | **tinkermate**:  | **xZetherx**:  |
 | 18:11 | **iloveicecream23669**:  | **malinka560718**:  |
@@ -50,10 +54,6 @@ _Updated 2027-01-02 18:11 UTC by the scrape workflow._
 | 18:11 | **12emanuel07**:  | **100XZZZZX**:  |
 | 18:11 | **zpance**:  | **Baconkingonlyx_x2**:  |
 | 18:11 | **magic_shop134043**:  | **kindrgrten0_o**:  |
-| 18:11 | **xDxvil777**:  | **moneysobig67676**:  |
-| 18:11 | **abdoosaad**:  | **Sillyseal_026**:  |
-| 18:11 | **Spooky91017**:  | **dollkenzie**:  |
-| 18:11 | **dolphin77354**:  | **st3fa74**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
