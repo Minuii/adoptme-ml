@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:31 UTC by the scrape workflow._
+_Updated 2027-01-02 20:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 88,961 | 2027-01-02T20:30 |
-| elve | 53 | 130,967 | 2027-01-02T20:31 |
+| amvgg | 53 | 89,316 | 2027-01-02T20:41 |
+| elve | 53 | 131,717 | 2027-01-02T20:40 |
 
-## AMVGG completed trades: 267,575 total
+## AMVGG completed trades: 267,599 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,586 |
+| 2027-01-02 | 4,610 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:31 | **randhawa00900**:  | **memoriesd4n**:  |
-| 20:31 | **THEGIRLFROMBELGIUMM**:  | **Skllont**:  |
-| 20:31 | **sassy_queen123470**:  | **MuzzAlwaysNt**:  |
-| 20:31 | **loadinqlila**:  | **kittykatloverrr1**:  |
-| 20:31 | **cgfsghj**:  | **irisjgh6**:  |
-| 20:31 | **karagolgeTR10**:  | **Uoooooorrrrr3**:  |
-| 20:31 | **sumejslol**:  | **bluedolphinnx**:  |
-| 20:31 | **08catman07**:  | **roykingoftheworld**:  |
-| 20:31 | **Cry_Baby022**:  | **08catman07**:  |
-| 20:31 | **anette23458**:  | **cUtE_Nefelh**:  |
-| 20:31 | **kiraaqqw**:  | **EllaUnicorn5631**:  |
-| 20:31 | **itsTHIAGO01**:  | **VortexyellowTurbo**:  |
-| 20:31 | **Moqqiz**:  | **2Edensh**:  |
-| 20:31 | **zhenixx12**:  | **Caveenx**:  |
-| 20:31 | **g_mamiqwert**:  | **KAKAEMBMESTE92**:  |
+| 20:41 | **GI4MMAGL4SMX0**:  | **Miyakox1**:  |
+| 20:41 | **Ch1efsi**:  | **GI4MMAGL4SMX0**:  |
+| 20:41 | **ELL4SV1BEY**:  | **x_starvibesz**:  |
+| 20:41 | **GustyClod6115**:  | **12kyanni12k**:  |
+| 20:41 | **dayavina**:  | **Nick_on1Ipad**:  |
+| 20:41 | **ParrotHarry1**:  | **mesmerizcd**:  |
+| 20:41 | **Cupidschokehold5**:  | **Doggylovertucker**:  |
+| 20:41 | **koraaa43**:  | **AriSuperGirl2021**:  |
+| 20:41 | **DumbBlocky**:  | **lnactiveWords**:  |
+| 20:41 | **DuckyMuffinz**:  | **milotaikgamer**:  |
+| 20:41 | **Fiomo0n**:  | **adorxsean**:  |
+| 20:41 | **Jogurcik322**:  | **Siren_AriaBlaze**:  |
+| 20:41 | **Ameera_109**:  | **Cwqxlly**:  |
+| 20:41 | **pr0klyat4ya1**:  | **belltiny**:  |
+| 20:36 | **Abomkw**:  | **rxberta_01**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
