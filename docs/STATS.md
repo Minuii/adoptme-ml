@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2027-01-02 14:11 UTC by the scrape workflow._
+_Updated 2027-01-02 14:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 80 | 2026-11-11T1036Z | 2027-01-02T0016Z |
-| amvgg | 205 | 2026-11-11T1036Z | 2027-01-01T1916Z |
+| amvgg | 206 | 2026-11-11T1036Z | 2027-01-02T1416Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 75,768 | 2027-01-02T14:11 |
-| elve | 53 | 111,909 | 2027-01-02T14:11 |
+| amvgg | 53 | 75,943 | 2027-01-02T14:15 |
+| elve | 53 | 111,935 | 2027-01-02T14:15 |
 
-## AMVGG completed trades: 265,732 total
+## AMVGG completed trades: 265,749 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,743 |
+| 2027-01-02 | 2,760 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 14:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:11 | **0arigamer**:  | **lokicanpi3**:  |
-| 14:11 | **safiqa99**:  | **DontCallMe2nd**:  |
-| 14:11 | **skyeeeeeeeee_999**:  | **immimi36**:  |
-| 14:11 | **RajaJawa0404**:  | **XAxelX88**:  |
-| 14:11 | **RajaJawa0404**:  | **axsrepis1999**:  |
-| 14:11 | **Hastaha4**:  | **RajaJawa0404**:  |
-| 14:11 | **Zuminkikiki**:  | **Lee_sonhe**:  |
-| 14:11 | **NURSAUKZ**:  | **keiy_rblx**:  |
-| 14:11 | **fIuorines**:  | **method611491**:  |
-| 14:11 | **Kotik_22822883**:  | **4lxnii**:  |
-| 14:11 | **Koshka_Alinka8**:  | **bloodymedsss**:  |
-| 14:11 | **Desired_Us3rn4m3**:  | **Sukuna_14330**:  |
-| 14:06 | **th_ughtful**:  | **clarspry**:  |
-| 14:06 | **hmmhh8**:  | **Xxkitkat06**:  |
-| 14:06 | **Mjames_2010**:  | **loafactory**:  |
+| 14:15 | **sharmine_langs**:  | **sorabunnies**:  |
+| 14:15 | **0bx_vrani**:  | **fashiongirl_2013**:  |
+| 14:15 | **mkefde**:  | **kajaterezka**:  |
+| 14:15 | **chocolattechu**:  | **xXVini_PyfXx**:  |
+| 14:15 | **marketkaaa_11**:  | **PIKM_lol**:  |
+| 14:15 | **Azamiscrt**:  | **wertyasd123erty523t**:  |
+| 14:15 | **kasandree**:  | **ReraFinny**:  |
+| 14:15 | **Car1os_xd**:  | **idk2234283**:  |
+| 14:15 | **t0mbston2e**:  | **adoptmeamvgg2**:  |
+| 14:15 | **11kpr**:  | **arseniylolol**:  |
+| 14:15 | **RealVeronnisaa**:  | **dylanhyperfan1000**:  |
+| 14:15 | **Maayas_17alt1**:  | **Iheartwho9**:  |
+| 14:15 | **Miss_lol636**:  | **KZ_cula**:  |
+| 14:15 | **C1NN4M4R0LLF0R3V3R**:  | **kajaterezka**:  |
+| 14:15 | **CuteBoyJian**:  | **sheepwoman128**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
@@ -75,22 +75,22 @@ _Updated 2027-01-02 14:11 UTC by the scrape workflow._
 | 2027-01-01 23:59 | Strawberry Tortle | neon fly ride | 83 | 85 |
 | 2027-01-01 23:59 | Strawberry Tortle | default no potion | 19.5 | 20 |
 
-## AMVGG value changes: 10,097 since 2026-06-02
+## AMVGG value changes: 10,181 since 2026-06-02
 
 | When (UTC) | Item | Changes |
 |---|---|---|
-| 2027-01-01 15:01 | Unicorn Horn | Item 0.18 → 0.1825 |
-| 2027-01-01 15:00 | Kitty Bat | Regular 0.007 → 0.0065, Neon 0.0175 → 0.015, Mega 0.065 → 0.06 |
-| 2027-01-01 15:00 | Slimingo | Regular 0.00675 → 0.0065, Neon 0.0175 → 0.015, Mega 0.07 → 0.06 |
-| 2027-01-01 15:00 | Catte | Regular 0.008 → 0.0075, Neon 0.025 → 0.0225, Mega 0.1 → 0.09 |
-| 2027-01-01 14:59 | Chocolate Dutch Guinea Pig | Regular 0.012 → 0.0115, Neon 0.0475 → 0.045, Mega 0.19 → 0.18 |
-| 2027-01-01 14:59 | Aestus | Regular 0.016 → 0.0155, Neon 0.065 → 0.0625, Mega 0.26 → 0.25 |
-| 2027-01-01 14:58 | Solaris | Regular 0.015 → 0.014, Neon 0.06 → 0.0575, Mega 0.24 → 0.23 |
-| 2027-01-01 14:58 | Cerberus | Regular 0.013 → 0.0125, Neon 0.0525 → 0.05, Mega 0.21 → 0.2 |
-| 2027-01-01 14:58 | Royal Mistletroll | Regular 0.0525 → 0.051, Neon 0.21 → 0.205, Mega 0.84 → 0.82 |
-| 2027-01-01 14:58 | Frostbite Bear | Regular 0.0475 → 0.045, Neon 0.18 → 0.17, Mega 0.72 → 0.68 |
-| 2027-01-01 14:57 | Cheetah | Regular 0.0255 → 0.0265, Neon 0.1025 → 0.1075, Mega 0.41 → 0.43 |
-| 2027-01-01 14:57 | Dango Penguins | Regular 0.0115 → 0.012, Neon 0.045 → 0.0475, Mega 0.18 → 0.19 |
-| 2027-01-01 14:56 | Dragonfruit Fox | Regular 0.0125 → 0.013, Neon 0.05 → 0.0525, Mega 0.2 → 0.21 |
-| 2027-01-01 14:56 | Husky | Regular 0.0135 → 0.013, Neon 0.055 → 0.0525, Mega 0.22 → 0.21 |
-| 2027-01-01 14:56 | Haetyphoon | Regular 0.0185 → 0.019, Neon 0.075 → 0.0775, Mega 0.3 → 0.31 |
+| 2027-01-02 13:44 | Toaster Hat | Item 0.075 → 0.0775 |
+| 2027-01-02 13:44 | Tiny Wings | Item 0.085 → 0.0875 |
+| 2027-01-02 13:44 | 2022 Birthday Party Horn | Item 0.0925 → 0.095 |
+| 2027-01-02 13:43 | 2022 Birthday Confetti Cannon | Item 0.0925 → 0.095 |
+| 2027-01-02 13:43 | Rain Cloud Hat | Item 0.1175 → 0.12 |
+| 2027-01-02 13:43 | 2022 Birthday Cupcake Shoes | Item 0.15 → 0.1525 |
+| 2027-01-02 13:43 | 2022 Birthday Cake | Item 0.17 → 0.175 |
+| 2027-01-02 13:42 | 2022 Birthday Party Hat | Item 0.175 → 0.1775 |
+| 2027-01-02 13:42 | Unicorn Horn | Item 0.1825 → 0.1875 |
+| 2027-01-02 13:42 | Halo | Item 0.255 → 0.26 |
+| 2027-01-02 13:42 | Angel Wings | Item 0.23 → 0.235 |
+| 2027-01-02 13:41 | Rainbow Maker | Item 0.59 → 0.6 |
+| 2027-01-02 13:41 | Strawberry Plushie Rider | Item 0.88 → 0.95 |
+| 2027-01-02 13:40 | SSBD Sunnies | Item 1.2 → 1.25 |
+| 2027-01-02 13:40 | Strawberry Cupcake Shoes | Item 1.48 → 1.53 |
