@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 18:16 UTC by the scrape workflow._
+_Updated 2027-01-02 18:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 18:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 84,232 | 2027-01-02T18:16 |
-| elve | 53 | 123,836 | 2027-01-02T18:16 |
+| amvgg | 53 | 84,590 | 2027-01-02T18:26 |
+| elve | 53 | 124,648 | 2027-01-02T18:25 |
 
-## AMVGG completed trades: 266,872 total
+## AMVGG completed trades: 266,941 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,883 |
+| 2027-01-02 | 3,952 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 18:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:16 | **slayqueenslay_10**:  | **129x956**:  |
-| 18:16 | **Paipapaprapaa**:  | **eluvsiii**:  |
-| 18:16 | **WaguriMywaifu1**:  | **autumn_blossommmm**:  |
-| 18:16 | **Mimie_Cool**:  | **starlight_shimmers2**:  |
-| 18:11 | **Campepsy**:  | **nabozari112**:  |
-| 18:11 | **tinkermate**:  | **xZetherx**:  |
-| 18:11 | **iloveicecream23669**:  | **malinka560718**:  |
-| 18:11 | **kiraaqqw**:  | **Amvggaltacoount**:  |
-| 18:11 | **AbigailLightSpark201**:  | **yurinew2208**:  |
-| 18:11 | **shy0_X**:  | **poplif15**:  |
-| 18:11 | **add_itspartytime097**:  | **rats4450**:  |
-| 18:11 | **Eunjaepretty**:  | **DanaRoblox_YT**:  |
-| 18:11 | **12emanuel07**:  | **100XZZZZX**:  |
-| 18:11 | **zpance**:  | **Baconkingonlyx_x2**:  |
-| 18:11 | **magic_shop134043**:  | **kindrgrten0_o**:  |
+| 18:26 | **lizzylvscupcakes**:  | **12kyanni12k**:  |
+| 18:26 | **Robinesmino**:  | **XzFoxC4CrazeMzX**:  |
+| 18:26 | **iivadx**:  | **XzFoxC4CrazeMzX**:  |
+| 18:26 | **Nik6329c**:  | **1Thebigbossboy**:  |
+| 18:26 | **roykingoftheworld**:  | **Po_1ka**:  |
+| 18:26 | **jj1vely**:  | **Juandre10**:  |
+| 18:26 | **lulilula_1lovu**:  | **happyoctopusgirl**:  |
+| 18:26 | **lulilula_1lovu**:  | **labosss782**:  |
+| 18:26 | **Sksisisisiskskjssja**:  | **melynagamer3**:  |
+| 18:26 | **aestumi**:  | **yeooooochii**:  |
+| 18:26 | **Lenyasbackup**:  | **historicalsins**:  |
+| 18:26 | **Ira_20086**:  | **kolbasca_top**:  |
+| 18:26 | **Cheeselebronjaymes**:  | **JenAYshin_podpischik**:  |
+| 18:26 | **tjnymatcha**:  | **kaibodydump**:  |
+| 18:26 | **Saji_Ls**:  | **6vynix**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
