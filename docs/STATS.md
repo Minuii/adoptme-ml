@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 13:01 UTC by the scrape workflow._
+_Updated 2027-01-02 13:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 13:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 73,427 | 2027-01-02T13:01 |
-| elve | 53 | 108,441 | 2027-01-02T13:01 |
+| amvgg | 53 | 73,753 | 2027-01-02T13:11 |
+| elve | 53 | 109,090 | 2027-01-02T13:11 |
 
-## AMVGG completed trades: 265,487 total
+## AMVGG completed trades: 265,531 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,498 |
+| 2027-01-02 | 2,542 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 13:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:01 | **viellynnnn**:  | **sleepysmi**:  |
-| 13:01 | **lunazayas12**:  | **realuseris_sh191125**:  |
-| 13:01 | **MrUGCfashion**:  | **sacphie**:  |
-| 13:01 | **Pxrozcoyg**:  | **Akeem8903133333**:  |
-| 13:01 | **E_mmaCrystal3004**:  | **0ri3lpretties**:  |
-| 13:01 | **tyviull**:  | **BiGBoi050**:  |
-| 13:01 | **inkyinkmachine**:  | **qwelxzz**:  |
-| 13:01 | **Azamiscrt**:  | **Monster_chee**:  |
-| 13:01 | **Gamerqueen1255**:  | **ssofiiiaa997**:  |
-| 13:01 | **rainthatxx**:  | **sleepysmi**:  |
-| 13:01 | **GGstan14**:  | **gigikent7**:  |
-| 13:01 | **lowsquaree**:  | **Itztassi2**:  |
-| 13:01 | **AerialVix**:  | **Azamiscrt**:  |
-| 13:01 | **mumiowwi**:  | **KazzuhaaAzz**:  |
-| 13:01 | **Sillykily0**:  | **smaIIstpaws**:  |
+| 13:11 | **KENMMA_1016**:  | **shesheshy**:  |
+| 13:11 | **Gamerqueen1255**:  | **tyviull**:  |
+| 13:11 | **trade11759**:  | **84382g**:  |
+| 13:11 | **MoDRic_4255**:  | **younabloxfruit**:  |
+| 13:11 | **Tomatoxxxblizzard**:  | **1tzMarPort**:  |
+| 13:11 | **parrot_loveraddic**:  | **shmurumey**:  |
+| 13:11 | **is_all00**:  | **U_sulla**:  |
+| 13:11 | **Quizzaff**:  | **margo_rinchik**:  |
+| 13:11 | **sadlostbunnie**:  | **66mint_99**:  |
+| 13:11 | **Rainey_39**:  | **bloodymedsss**:  |
+| 13:11 | **hikaow1w**:  | **uthfuj15**:  |
+| 13:11 | **priorlovers**:  | **Mimikoko751**:  |
+| 13:11 | **henrissy0**:  | **elenaxxsd**:  |
+| 13:11 | **smaIIstpaws**:  | **h4_cd**:  |
+| 13:11 | **smaIIstpaws**:  | **h4_cd**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
