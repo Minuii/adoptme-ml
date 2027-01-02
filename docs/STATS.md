@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 16:31 UTC by the scrape workflow._
+_Updated 2027-01-02 16:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 16:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 80,609 | 2027-01-02T16:30 |
-| elve | 53 | 118,617 | 2027-01-02T16:31 |
+| amvgg | 53 | 80,979 | 2027-01-02T16:41 |
+| elve | 53 | 119,303 | 2027-01-02T16:40 |
 
-## AMVGG completed trades: 266,349 total
+## AMVGG completed trades: 266,437 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,360 |
+| 2027-01-02 | 3,448 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 16:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:31 | **artemihhx**:  | **lolacc1234567890**:  |
-| 16:31 | **Nastia_14729**:  | **huntssr**:  |
-| 16:31 | **luvyerh**:  | **zebre_2013**:  |
-| 16:31 | **Ugg2888**:  | **Mycolosas**:  |
-| 16:31 | **OliviaTusja**:  | **atweakk**:  |
-| 16:26 | **amvggholder**:  | **maddy_maee08**:  |
-| 16:26 | **auntiexleah**:  | **Sonya73p**:  |
-| 16:26 | **onyx11414**:  | **purinmym3ow**:  |
-| 16:26 | **1_mHeart**:  | **kiraaqqw**:  |
-| 16:26 | **L0V3L1MXTTY**:  | **HamFam1090**:  |
-| 16:26 | **Amy_lee1239**:  | **AdoraesAltAccount**:  |
-| 16:26 | **Cupidschokehold5**:  | **Doggylovertucker**:  |
-| 16:26 | **teachmespinjitzu**:  | **ILOOOVEEEEBELLY303**:  |
-| 16:26 | **Ldshadowleopard2**:  | **Yliya231010**:  |
-| 16:26 | **aqwrty9**:  | **Mx1shu**:  |
+| 16:41 | **baroda_29**:  | **LevelMisisAnastasiya**:  |
+| 16:41 | **Lucky_VORTEX201819**:  | **katxyria**:  |
+| 16:41 | **baroda_29**:  | **Artemis63747**:  |
+| 16:41 | **xxX_LunaxxxX00**:  | **sunday0_01**:  |
+| 16:41 | **baroda_29**:  | **ariestriaa516**:  |
+| 16:41 | **OPlegend08**:  | **FliixisTir3d**:  |
+| 16:41 | **ugor1985**:  | **arturloginov4563**:  |
+| 16:41 | **roykingoftheworld**:  | **PhD_Morpheus**:  |
+| 16:41 | **streylla**:  | **ugl4st3phan**:  |
+| 16:41 | **flower_1851**:  | **sigmaizzmailovvvv2**:  |
+| 16:41 | **ezgizemfan23**:  | **weom277**:  |
+| 16:41 | **xdollysorrow_izzyx5x**:  | **caxap_rumi**:  |
+| 16:41 | **m4j3st1c_z3r1**:  | **Chiki_cou**:  |
+| 16:41 | **Mikasa_Ackerman385**:  | **FishyBloxYT2_0**:  |
+| 16:41 | **katxyria**:  | **carlostrain122**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
