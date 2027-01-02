@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:26 UTC by the scrape workflow._
+_Updated 2027-01-02 20:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 88,778 | 2027-01-02T20:25 |
-| elve | 53 | 130,893 | 2027-01-02T20:25 |
+| amvgg | 53 | 88,961 | 2027-01-02T20:30 |
+| elve | 53 | 130,967 | 2027-01-02T20:31 |
 
-## AMVGG completed trades: 267,540 total
+## AMVGG completed trades: 267,575 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,551 |
+| 2027-01-02 | 4,586 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:25 | **kxy4ever**:  | **Coco_1016359**:  |
-| 20:25 | **DuckyMuffinz**:  | **yxxrzzcoow**:  |
-| 20:25 | **byanncat123**:  | **arseniylolol**:  |
-| 20:25 | **arseniylolol**:  | **byanncat123**:  |
-| 20:25 | **YoSouYcaro**:  | **Bogdaha955**:  |
-| 20:25 | **trecnor**:  | **ise_0889**:  |
-| 20:25 | **KAKOiTO_KB**:  | **S1cvX**:  |
-| 20:25 | **adoptmeamvgg2**:  | **H0LLYSHAUL**:  |
-| 20:25 | **LapshJ0yfulSoul**:  | **Vacybe**:  |
-| 20:25 | **irisskaww**:  | **sleepjn_g**:  |
-| 20:25 | **narwhalslov**:  | **Juna_Lou**:  |
-| 20:25 | **VortexyellowTurbo**:  | **itsTHIAGO01**:  |
-| 20:25 | **itsTHIAGO01**:  | **Paipapaprapaa**:  |
-| 20:21 | **Iluvcatstheyarekool**:  | **sigmaizzmailovvvv2**:  |
-| 20:21 | **littyamelia**:  | **airiska_iriska3**:  |
+| 20:31 | **randhawa00900**:  | **memoriesd4n**:  |
+| 20:31 | **THEGIRLFROMBELGIUMM**:  | **Skllont**:  |
+| 20:31 | **sassy_queen123470**:  | **MuzzAlwaysNt**:  |
+| 20:31 | **loadinqlila**:  | **kittykatloverrr1**:  |
+| 20:31 | **cgfsghj**:  | **irisjgh6**:  |
+| 20:31 | **karagolgeTR10**:  | **Uoooooorrrrr3**:  |
+| 20:31 | **sumejslol**:  | **bluedolphinnx**:  |
+| 20:31 | **08catman07**:  | **roykingoftheworld**:  |
+| 20:31 | **Cry_Baby022**:  | **08catman07**:  |
+| 20:31 | **anette23458**:  | **cUtE_Nefelh**:  |
+| 20:31 | **kiraaqqw**:  | **EllaUnicorn5631**:  |
+| 20:31 | **itsTHIAGO01**:  | **VortexyellowTurbo**:  |
+| 20:31 | **Moqqiz**:  | **2Edensh**:  |
+| 20:31 | **zhenixx12**:  | **Caveenx**:  |
+| 20:31 | **g_mamiqwert**:  | **KAKAEMBMESTE92**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
