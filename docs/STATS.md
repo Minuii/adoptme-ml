@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 05:41 UTC by the scrape workflow._
+_Updated 2027-01-02 05:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 05:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 59,441 | 2027-01-02T05:41 |
-| elve | 53 | 87,888 | 2027-01-02T05:40 |
+| amvgg | 53 | 59,595 | 2027-01-02T05:45 |
+| elve | 53 | 87,954 | 2027-01-02T05:46 |
 
-## AMVGG completed trades: 264,105 total
+## AMVGG completed trades: 264,138 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,116 |
+| 2027-01-02 | 1,149 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 05:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:36 | **Max_game751**: Pupcake (MR), Pancake Stack | **unicornsparkle20097**: Blue Ringed Octopus (MFR) |
-| 05:36 | **Katkittymeowz**: Tiny Wings | **everyoneloveztyler**: Hare (NR) |
-| 05:36 | **Omsugra**: Pig (R) | **sarahjim200**: Halloween White Ghost Dragon (NFR) |
-| 05:36 | **pranavsen**: Fly-A-Pet Potion ×2 | **bvyarr**: Dragon Train |
-| 05:36 | **SilaEnte**: Orange Butterfly, White Amazon, Moon Rabbit, Pretty Pony, Winged Horse, Blue Ringed Octopus, Squid, Baku, Happy Duckling, Musk Ox | **ratatyu345gg**: Field Mouse (FR) |
-| 05:36 | **SupercoolAliyah5**: Hare (MFR) | **Alxqluvs92**: Unicorn Horn ×2 |
-| 05:36 | **Zitzephyr**: Snowy Bear (M) ×2 | **Immunity_Lori**: Ride-A-Pet Potion |
-| 05:36 | **nuggets0162**: Ride-A-Pet Potion | **Omsugra**: Crystal Egg ×18 |
-| 05:36 | **CuzImMrsDNA1**: Fly-A-Pet Potion | **P00L_UN1C0RNFL0T13**: Ride-A-Pet Potion ×2 |
-| 05:36 | **hijirivs**: Golden Lettuce | **Omsugra**: Moose Calf |
-| 05:36 | **Krewfram**: Fly-A-Pet Potion | **P00L_UN1C0RNFL0T13**: Ride-A-Pet Potion ×2 |
-| 05:36 | **hello_oliya**: Fly-A-Pet Potion, Koi Carp | **XxStxrly123yt**: Ride-A-Pet Potion ×2 |
-| 05:36 | **Cry_Baby022**: Snowshoe Hare (M) | **GamerGirl_funneh16**: Ride-A-Pet Potion |
-| 05:36 | **exlopal**: Pupcake (MFR), Dragonfruit Fox (MFR), Tiny Wings, Goth Shoes | **Amzner126**: Alpaca (FR), Bunny Swirl (MFR) |
-| 05:36 | **codasty15**: Panda (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **St0rmy0100**: Arctic Fox (FR) |
+| 05:45 | **Megumi_hanabi**: Ride-A-Pet Potion ×18 | **dwqnimeow**: Kangaroo (FR) |
+| 05:45 | **man_4658**: Fairy Bat Dragon, Fly-A-Pet Potion | **Mini_andriw**: Strawberry Hatchlings, Strawberry Tortle |
+| 05:45 | **cherriebunniex**: Ride-A-Pet Potion | **Cattychiee**: Ezo Flying Squirrel ×18 |
+| 05:45 | **cherriebunniex**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
+| 05:45 | **xdlennonYT123**: Elephant (R) | **1aleishakym**: Strawberry Hatchlings ×2, Fly-A-Pet Potion, Dango Penguins |
+| 05:45 | **UnicornAshAshley986**: Fly-A-Pet Potion ×4, Ride-A-Pet Potion ×2, Pet Handler Pro Certificate | **vika777120**: Arctic Fox |
+| 05:45 | **cannibalyard**: Owlbear (MFR), Strawberry Hatchlings (R) ×2, Strawberry Hatchlings (F), Strawberry Hatchlings | **dinos_vibes**: Haetae (FR) |
+| 05:45 | **afterIoveee**: Strawberry Tortle (FR) | **jxsamii**: Rain Cloud Hat, Spring Bunny Feet |
+| 05:45 | **angelkittyyy444**: Owl (NFR) | **KebabchikNoRu**: Frost Dragon (NFR) |
+| 05:45 | **krytoutwix**: Albatross (NFR), Dilophosaurus, Gorilla, Jumpscare, Weevil, Crab, Tegu, Wolpertinger, Aztec Egg, Basic Egg ×3, Fairy Bat Dragon Sticker, Pirate Dog Sticker, Aurora Fox Sticker | **albina_52uwu**: Fly-A-Pet Potion |
+| 05:45 | **millionmoloko**: Arctic Reindeer (FR), Strawberry Shortcake Bat Dragon (FR) ×2, Pig (NFR) | **Mcdonaldsofaustralia**: Balloon Unicorn (FR) |
+| 05:45 | **imjsaverage**: Kiwi ×5 | **llkkiop12345**: Fly-A-Pet Potion ×2, Ride-A-Pet Potion |
+| 05:45 | **marshmealooo**: Cryptid (FR) | **Sonijhb**: Dalmatian (FR), Hot Doggo (R), Ride-A-Pet Potion |
+| 05:45 | **usben1apple**: Turtle (NFR), Cabbit (FR), Aurelicorn ×2 | **nevaletugo**: Cryptid (FR) |
+| 05:45 | **Xxwoman_welllll**: Ride-A-Pet Potion ×15, Golden Bone | **AbbyIzCoOl1**: Munchkin Cat (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
