@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 19:11 UTC by the scrape workflow._
+_Updated 2027-01-02 19:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 19:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 86,192 | 2027-01-02T19:11 |
-| elve | 53 | 127,131 | 2027-01-02T19:10 |
+| amvgg | 53 | 86,387 | 2027-01-02T19:15 |
+| elve | 53 | 127,159 | 2027-01-02T19:15 |
 
-## AMVGG completed trades: 267,155 total
+## AMVGG completed trades: 267,177 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,166 |
+| 2027-01-02 | 4,188 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 19:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 19:11 | **muniradypa**:  | **90vhss**:  |
-| 19:11 | **doyoumissmyloveyet**:  | **Mariarbx77**:  |
-| 19:11 | **PolinaCt25**:  | **avoxmunk**:  |
-| 19:11 | **artennt**:  | **amiaaaa20**:  |
-| 19:11 | **dollxx_zz**:  | **Dianatorgoo**:  |
-| 19:11 | **CakeRose17**:  | **xdParad1se**:  |
-| 19:11 | **Paipapaprapaa**:  | **RblxInland6822**:  |
-| 19:06 | **artennt**:  | **caandynecklaces**:  |
-| 19:06 | **Juuul77**:  | **krishold3r**:  |
-| 19:06 | **schIoobie**:  | **aguamexicana9**:  |
-| 19:06 | **muniradypa**:  | **hrghhhg2**:  |
-| 19:06 | **Willis20237**:  | **Angel_darks0**:  |
-| 19:06 | **juli_ii2018**:  | **savxxkknn**:  |
-| 19:06 | **krishold3r**:  | **DemonSunset2009**:  |
-| 19:06 | **XxBELINDA02xX**:  | **Ewana_gg**:  |
+| 19:15 | **ThePrincessGamerYTC**:  | **unikittyejb2009**:  |
+| 19:15 | **bunniscs**:  | **ContentOtter9075**:  |
+| 19:15 | **FALSE_RAINBOW**:  | **sharksrskary**:  |
+| 19:15 | **you35o**:  | **loxxaoon**:  |
+| 19:15 | **YesItsMeUnknownGuy**:  | **Arina123412324**:  |
+| 19:15 | **RILEYxXcutegamer**:  | **ashleydumpVv**:  |
+| 19:15 | **Aslanyxa1**:  | **xR0S4Xx**:  |
+| 19:15 | **Caveenx**:  | **wrreyyp**:  |
+| 19:15 | **WhinyBuny**:  | **LjaljaKurazh84**:  |
+| 19:15 | **dudol1002**:  | **wrreyyp**:  |
+| 19:15 | **chr1zzxx**:  | **ise_0889**:  |
+| 19:15 | **atarashi_GAKKOU1**:  | **wrreyyp**:  |
+| 19:15 | **24xJoys**:  | **CuentaFake_84**:  |
+| 19:15 | **jskhf_82664**:  | **Imwatchingyou_66607**:  |
+| 19:15 | **ytushaa**:  | **gigikent7**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
