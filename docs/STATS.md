@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 10:56 UTC by the scrape workflow._
+_Updated 2027-01-02 11:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 10:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 69,428 | 2027-01-02T10:56 |
-| elve | 53 | 103,125 | 2027-01-02T10:55 |
+| amvgg | 53 | 69,577 | 2027-01-02T11:01 |
+| elve | 53 | 103,206 | 2027-01-02T11:01 |
 
-## AMVGG completed trades: 265,086 total
+## AMVGG completed trades: 265,089 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,097 |
+| 2027-01-02 | 2,100 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,9 @@ _Updated 2027-01-02 10:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:01 | **Veyyronnie**:  | **idontknowman981**:  |
+| 11:01 | **AMINO4KA7U**:  | **rotpargamer**:  |
+| 11:01 | **roykingoftheworld**:  | **galito40**:  |
 | 10:56 | **jaehanie1**:  | **soytradeadoraadopt**:  |
 | 10:56 | **Josephiaaa0**:  | **LLDoNiL**:  |
 | 10:56 | **CakeRose17**:  | **Gamerqueen1255**:  |
@@ -51,9 +54,6 @@ _Updated 2027-01-02 10:56 UTC by the scrape workflow._
 | 10:51 | **sleepysyamz**:  | **Xxsunflower_watherxX**:  |
 | 10:51 | **kajaterezka**:  | **avasquad367**:  |
 | 10:51 | **AMINO4KA7U**:  | **Nastik_XX**:  |
-| 10:51 | **Imjuliecokiewhite**:  | **Leah_224466bestie**:  |
-| 10:51 | **omlisage_amvgg**:  | **Xxsunflower_watherxX**:  |
-| 10:51 | **FB_imaya**:  | **TheRataYTQueso2**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
