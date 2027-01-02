@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 04:11 UTC by the scrape workflow._
+_Updated 2027-01-02 04:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 04:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 56,488 | 2027-01-02T04:11 |
-| elve | 53 | 83,407 | 2027-01-02T04:10 |
+| amvgg | 53 | 56,659 | 2027-01-02T04:16 |
+| elve | 53 | 83,428 | 2027-01-02T04:16 |
 
-## AMVGG completed trades: 263,855 total
+## AMVGG completed trades: 263,875 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 866 |
+| 2027-01-02 | 886 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 04:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 04:11 | **ivanps99**: Sushi Penguin, Clockwork Mouse (M), Skelicorn (N) | **XzMonolds**: Pet Handler Pro Certificate |
-| 04:11 | **zzz1msleepy**: Ranger Beaver (MFR), Puptune (MR) | **Monyrgarci**: English Sheepdog (MFR) |
-| 04:11 | **tinysald**: Meerkat (R) | **Chriss_20122**: Ride-A-Pet Potion ×5 |
-| 04:11 | **TMDung20**: Turtle (FR) | **essasherynion**: Kangaroo (FR), Ride-A-Pet Potion ×7 |
-| 04:11 | **OBVRI55**: French Bulldog (MFR), Ride-A-Pet Potion, Cotton Candy Hat, Summer Straw Hat, Pink Heart Glasses, Pink Instant Camera, Star Sunglasses | **shevqn**: Puffer Fish (MFR) |
-| 04:11 | **irusik_rbx0**: Paint Sealer ×12 | **pawinccess**: Ride-A-Pet Potion |
-| 04:11 | **tinerisarat**: Thunderfisher (N) ×2, White Chef Hat, Snowshoe Hare (N), Bolt (N) | **stewdie0**: Ride-A-Pet Potion |
-| 04:01 | **fefepandapro**: Cabbit (R) | **LudaHaZabiv**: Turtle (FR), Ride-A-Pet Potion ×17 |
-| 04:01 | **King_x506**: Parrot (FR), Ride-A-Pet Potion | **amvggrey**: Candy Cannon |
-| 04:01 | **Lifeautumns**: Pet Handler Pro Certificate ×3 | **xXhawa_xX**: Sheeeeep |
-| 04:01 | **Mexicoisthebest64**: Border Collie (FR), Border Collie | **sassy_queen123470**: Halo |
-| 04:01 | **Shayreen1234**: Golden Walrus | **ayxnasa**: Lebkuchilla |
-| 04:01 | **catpod49**: Jekyll Hydra (R), Ride-A-Pet Potion | **kaylamicmi**: Frostbite Bear (FR), Octopus (NFR), Black Panther (NR), Sakura Spirit (R), Owlbear (FR) |
-| 04:01 | **baroda_29**: Strawberry Hatchlings (NFR) | **PearlPlaysAlot**: Strawberry Hatchlings ×4, Strawberry Hatchlings (FR) |
-| 04:01 | **Hungry_Sleppy**: Aurelicorn | **jimni13300**: Strawberry Hatchlings |
+| 04:16 | **aloiv484**: Spinning Cat Animated Sticker, Tasmanian Devil (MR) | **VANEVLS**: Unicorn Horn |
+| 04:16 | **3nvymp3**: Balloon Unicorn (NFR) | **emmaaaaxl**: Balloon Unicorn (FR), Crow, Candicorn, Tiny Wings, Cabbit (NFR), Rainbow Maker |
+| 04:16 | **Shayreen1234**: Nutcracker Squirrel (N) ×2 | **carlovalencia08**: Lebkuchilla |
+| 04:16 | **PARAZITKA14888**: Snowshoe Hare (M) ×3 | **itzz_Keys**: Fly-A-Pet Potion |
+| 04:16 | **rxtsvqzz**: Cow (R), Ride-A-Pet Potion, Pet Handler Pro Certificate, Arctic Fox, Burger Bear, Lebkuchilla | **Car1os_xd**: Arctic Reindeer (FR) |
+| 04:16 | **Car1os_xd**: Burger Bear | **Junoixxe**: Ride-A-Pet Potion |
+| 04:16 | **Shayreen1234**: Ride-A-Pet Potion | **azulax1**: Lebkuchilla, Teddy Bear |
+| 04:16 | **kierraotheracc2**: Tiny Wings, Toaster Hat, Enchanted Broomstick, Ride-A-Pet Potion | **wldnsdlrnldudna**: Ram (MFR) |
+| 04:16 | **ariana205098**: Fly-A-Pet Potion, Snowy Bear ×5 | **TinyBunnyhere**: Ride-A-Pet Potion ×2 |
+| 04:16 | **Shiikigamii**: Mini Pig (FR), Toaster Hat | **bblushbloomm**: Dalmatian (FR) |
+| 04:16 | **baby_demonakakj**: Spring Bunny Hood | **dwqnimeow**: Ride-A-Pet Potion ×5 |
+| 04:16 | **dwqnimeow**: Chocolate Chip Bat Dragon (FR) | **Angel_darks0**: Aurelicorn, Strawberry Hatchlings (FR), Arctic Dusk Dragon (NFR), Arctic Dusk Dragon (R), Angus Calf (MFR), Glormy Leo (FR) |
+| 04:16 | **ImBrokee_0**: Pupcake (M) | **DontCallMe2nd**: Ride-A-Pet Potion ×8 |
+| 04:16 | **Car1os_xd**: African Wild Dog (FR) ×2, Albino Monkey (R), Fly-A-Pet Potion, Pet Handler Pro Certificate | **iiAlavi**: Frost Dragon (FR) |
+| 04:16 | **Upbeat5674_alt2**: Green Butterfly (NFR), Frost Fury (FR) ×2 | **manucraftyt01tina**: Strawberry Hatchlings ×2 |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
