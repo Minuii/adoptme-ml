@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 11:41 UTC by the scrape workflow._
+_Updated 2027-01-02 11:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 11:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 70,840 | 2027-01-02T11:41 |
-| elve | 53 | 105,106 | 2027-01-02T11:40 |
+| amvgg | 53 | 71,008 | 2027-01-02T11:45 |
+| elve | 53 | 105,166 | 2027-01-02T11:46 |
 
-## AMVGG completed trades: 265,213 total
+## AMVGG completed trades: 265,220 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,224 |
+| 2027-01-02 | 2,231 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,13 @@ _Updated 2027-01-02 11:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 11:45 | **Sunset_Honeyz**:  | **Manga11998**:  |
+| 11:45 | **raizeen_vt**:  | **LLDoNiL**:  |
+| 11:45 | **caxarok_ponosik52**:  | **cookieuxblox**:  |
+| 11:45 | **silentsaphiresnake**:  | **DVSeyb**:  |
+| 11:45 | **tugfkgdtif**:  | **ItsmeOhChanwoo**:  |
+| 11:45 | **lera_liv240**:  | **dnaiisturn**:  |
+| 11:45 | **NURSAUKZ**:  | **CAXAPOK_bvd**:  |
 | 11:41 | **doctor_lomm**:  | **RealVeronnisaa**:  |
 | 11:41 | **PrincessA1496**:  | **0mikaxyuu0**:  |
 | 11:41 | **Tusk_xxd**:  | **vika777120**:  |
@@ -47,13 +54,6 @@ _Updated 2027-01-02 11:41 UTC by the scrape workflow._
 | 11:41 | **Sofiyee7**:  | **anutik_awesome**:  |
 | 11:41 | **TradewithSR**:  | **CahayaTimurBarat**:  |
 | 11:41 | **Paisley50AriaQuestTV**:  | **SweetJunjun20**:  |
-| 11:41 | **sharmine_langs**:  | **adohwa_3**:  |
-| 11:41 | **Hrohen2**:  | **Oksanka346**:  |
-| 11:41 | **kissofwoe**:  | **llioed30**:  |
-| 11:41 | **mushromsubstrate**:  | **rocky91353**:  |
-| 11:41 | **Selma5510**:  | **mushromsubstrate**:  |
-| 11:41 | **Death_Gun1432**:  | **katosika124**:  |
-| 11:41 | **sereinithea**:  | **talliqt**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
