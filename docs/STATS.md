@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 10:31 UTC by the scrape workflow._
+_Updated 2027-01-02 10:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 10:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 68,659 | 2027-01-02T10:31 |
-| elve | 53 | 101,716 | 2027-01-02T10:31 |
+| amvgg | 53 | 68,957 | 2027-01-02T10:41 |
+| elve | 53 | 102,456 | 2027-01-02T10:41 |
 
-## AMVGG completed trades: 264,993 total
+## AMVGG completed trades: 265,022 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,004 |
+| 2027-01-02 | 2,033 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 10:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 10:31 | **MariaCrisRO_XAX1**:  | **Good_plane13**:  |
-| 10:31 | **roykingoftheworld**:  | **Muamore_4668**:  |
-| 10:31 | **xxl_123Gghj**:  | **pepapepa333**:  |
-| 10:31 | **ZidronCOl**:  | **muniradypa**:  |
-| 10:31 | **kykykykyky_yy**:  | **lena_ollaaa**:  |
-| 10:31 | **robloxminecraft2552**:  | **syavcas**:  |
-| 10:31 | **tur_1max**:  | **Osakana63**:  |
-| 10:31 | **tjyvvg**:  | **Catcik_UA**:  |
-| 10:31 | **TrvstedEmX**:  | **codasty15**:  |
-| 10:31 | **Matilda_Mackon**:  | **09tz7**:  |
-| 10:31 | **DRZeBRol**:  | **MapleLull**:  |
-| 10:31 | **tjyvvg**:  | **CloudyFalconpro4**:  |
-| 10:31 | **Nvllixy**:  | **ahmgh01**:  |
-| 10:31 | **AMINO4KA7U**:  | **edmunds15**:  |
-| 10:31 | **Headless_143**:  | **CloudyFalconpro4**:  |
+| 10:41 | **ugl4st3phan**:  | **1_1cray**:  |
+| 10:41 | **alexlee1595121**:  | **unsentvows**:  |
+| 10:41 | **kiraaqqw**:  | **llioed30**:  |
+| 10:41 | **rabbit0910114**:  | **moonlight_staryyyyy**:  |
+| 10:41 | **PrincessA1496**:  | **TYTkuza23**:  |
+| 10:36 | **DioBrando_pidr**:  | **amogys2370**:  |
+| 10:36 | **Vickersplays**:  | **Whitemen5323**:  |
+| 10:36 | **silvergrillx**:  | **baby_bloomz**:  |
+| 10:36 | **CAXAROK2015052**:  | **justM1R1**:  |
+| 10:36 | **Flyjenta**:  | **no_anniaomg**:  |
+| 10:36 | **NEZZAandVANESSA**:  | **xBluBil**:  |
+| 10:36 | **kykykykyky_yy**:  | **chvk_caxapok56**:  |
+| 10:36 | **pillyboiintown**:  | **lcmhuman**:  |
+| 10:36 | **Cheeselebronjaymes**:  | **millixq3**:  |
+| 10:36 | **xaoichaanx**:  | **phyopyaewilliam**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
