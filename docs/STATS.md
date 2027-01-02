@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 09:56 UTC by the scrape workflow._
+_Updated 2027-01-02 10:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 09:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 67,568 | 2027-01-02T09:56 |
-| elve | 53 | 100,274 | 2027-01-02T09:55 |
+| amvgg | 53 | 67,748 | 2027-01-02T10:01 |
+| elve | 53 | 100,322 | 2027-01-02T10:01 |
 
-## AMVGG completed trades: 264,872 total
+## AMVGG completed trades: 264,881 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,883 |
+| 2027-01-02 | 1,892 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 09:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 10:01 | **8cherri**:  | **Yourgrandadpullsfr**:  |
+| 10:01 | **flufflyyxiaaa**:  | **ophyns**:  |
+| 10:01 | **muniradypa**:  | **flufflyyxiaaa**:  |
+| 10:01 | **vvsbvvss**:  | **Lesli8927**:  |
+| 10:01 | **SmolMinxy**:  | **sveonghyeon**:  |
+| 10:01 | **AMINO4KA7U**:  | **Russian_pepa12780**:  |
+| 10:01 | **vxn_ny**:  | **brumgildav**:  |
+| 10:01 | **poketmon2013**:  | **OXQBR**:  |
+| 10:01 | **khyzertumirangtres**:  | **AxtroUwUBanana**:  |
 | 09:56 | **Aplushii**:  | **kcywa_ket**:  |
 | 09:56 | **02_Hxl**:  | **zjKC7l**:  |
 | 09:56 | **redthxt**:  | **scooterkidamy**:  |
 | 09:56 | **5nudkr1m**:  | **Yumi_Rose8**:  |
 | 09:56 | **sleepysmi**:  | **hiitsizzie_OMGG**:  |
 | 09:56 | **hiitsizzie_OMGG**:  | **nhwbluelemon**:  |
-| 09:56 | **Mouses_2513**:  | **INonameDot**:  |
-| 09:56 | **qwpxxx0**:  | **celeb_140**:  |
-| 09:56 | **Ssiarellaa**:  | **zayyeene**:  |
-| 09:56 | **mewkaiso**:  | **Dontrymeomm**:  |
-| 09:56 | **Frocxx04**:  | **iq0twix**:  |
-| 09:56 | **sveonghyeon**:  | **JuJu200LoL10**:  |
-| 09:56 | **florence_23111**:  | **jhowk29**:  |
-| 09:56 | **kajaterezka**:  | **c0l1sh**:  |
-| 09:56 | **muniradypa**:  | **q4uxa**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
