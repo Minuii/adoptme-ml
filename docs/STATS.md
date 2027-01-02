@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 03:11 UTC by the scrape workflow._
+_Updated 2027-01-02 03:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 03:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 54,393 | 2027-01-02T03:11 |
-| elve | 53 | 80,210 | 2027-01-02T03:10 |
+| amvgg | 53 | 54,566 | 2027-01-02T03:15 |
+| elve | 53 | 80,223 | 2027-01-02T03:16 |
 
-## AMVGG completed trades: 263,657 total
+## AMVGG completed trades: 263,671 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 668 |
+| 2027-01-02 | 682 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 03:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 03:15 | **amvgglvr**: Unicorn Horn | **Lemonadesweer1**: 2022 Birthday Party Hat |
+| 03:15 | **3anyda_xd**: Snowy Bear ×3 | **smoopysalad327**: Retired Egg |
+| 03:15 | **bisogoj**: Rabbit (MFR), Wood Pigeon (FR) | **jimni13300**: Ride-A-Pet Potion ×4 |
+| 03:15 | **PolinaCt25**: Elephant (FR), Fly-A-Pet Potion, Mrs. Whiskerpips (N) | **jimni13300**: Kangaroo (FR) |
+| 03:15 | **m2gG8**: Copycat | **themudwizard**: Ride-A-Pet Potion ×6 |
+| 03:15 | **luvpearlys**: Winged Tiger (MFR), Hot Doggo (MFR), Goat (MFR), Kangaroo (MFR), Lion Cub (MFR) | **SkaterPlayzQueen2016**: Bat Dragon (FR), Unicorn Horn |
+| 03:15 | **x3mI1**: Peppermint Penguin, Fairy Bat Dragon, Rain Cloud Hat, 2022 Birthday Party Horn | **ogNxmo**: Rainbow Maker |
+| 03:15 | **Thexsunken_soulx**: Rain Cloud Hat ×2, Chihuahua | **x3mI1**: Halo |
+| 03:15 | **cinnamqnfrappe**: Dragonfruit Fox (MFR), Fly-A-Pet Potion ×4 | **fwinnv**: Great Pyrenees (MFR), Chocolate Dutch Guinea Pig (MFR) |
+| 03:15 | **xMilliexKitty**: Albino Bat (MR) | **silenceddfeelings**: Frog (MFR), Dragonfruit Fox (R) |
+| 03:15 | **67denalialt**: Purrowl ×4, Retired Egg ×2 | **Andeliz10_3**: Purrowl (N) |
+| 03:15 | **lilldesire**: Mini Schnauzer (MFR) | **Lisfps123**: Owlbear (NFR) |
+| 03:15 | **slaypookieperspn**: Strawberry Shortcake Bat Dragon (MFR), Crow (NFR), Munchkin Cat (MFR), Groundhog (MFR), Royal Palace Spaniel (MFR), Ride-A-Pet Potion | **Paletazow**: Cryptid (MFR) |
+| 03:15 | **elproXD_7v7**: Chihuahua ×15 | **traashaq**: Ride-A-Pet Potion ×3 |
 | 03:11 | **Teddyklao**: Ice Cream Hermit Crab | **themudwizard**: Ride-A-Pet Potion ×2 |
-| 03:11 | **qwertsssik**: Ride-A-Pet Potion, Golden Bone, Fishbone Badge, Yellow Designer Backpack, Three Blind Mice, Royal Fairytale Egg | **camiilita_7w7**: Dimension Drifter (NR), Patchy Bear (M) |
-| 03:11 | **Nick_on1Ipad**: Diamond Butterfly (NFR), Kangaroo (FR) ×2, Unicorn Backpack | **DalkRangerYt**: Crow (FR) |
-| 03:11 | **HappinessXVII**: Snowy Fox ×18 | **ireallylove_food6**: Copycat |
-| 03:11 | **sokyincito**: Eaten Donut | **Slayqueen23079**: Galaxy Explorer Helmet |
-| 03:11 | **FIow102o98**: Aurelicorn | **flexerky**: Ride-A-Pet Potion ×5, Fly-A-Pet Potion |
-| 03:11 | **rqeraee**: Alpaca (NR) | **Backturn12**: Strawberry Shortcake Bat Dragon (FR), Strawberry Shortcake Bat Dragon, Arctic Fox (FR), Arctic Fox (R), Albino Monkey (FR), Fly-A-Pet Potion, Albino Bat |
-| 03:11 | **NataliaisaMB2020**: Corn Doggo (MFR) | **lmaoitsJoseph**: Slime (MFR) |
-| 03:11 | **admnthnto3ccbd**: Peppermint Penguin (FR) | **lmaoitsJoseph**: Corn Doggo (MFR) |
-| 03:11 | **Doggylovertucker**: Cryptid (FR), Pancake Stack, Fly-A-Pet Potion ×2 | **bincujuli**: Candicorn (NFR), Siamese Cat (NR) |
-| 03:11 | **bincujuli**: Zombie Wolf | **Delilahpink04**: Ride-A-Pet Potion |
-| 03:11 | **cuthbertbean**: Diamond Albatross (MFR), Ride-A-Pet Potion | **NathanPlayz83**: Meerkat (MFR), Strawberry Hatchlings |
-| 03:11 | **ccrowfeather**: Head Chef, Meerkat | **Elmasinsano_392**: Shiver Wolf (M) |
-| 03:11 | **PrincessA1496**: Snowy Fox ×6 | **SantaniyxRBLX**: Ride-A-Pet Potion |
-| 03:11 | **y_fluttershy**: Goose, Strawberry Shortcake Bat Dragon (FR), Flamingo (FR), Kangaroo (FR), Meerkat (NR), Blue Dog (FR), Ride-A-Pet Potion ×3 | **itscatnoirpeople**: Crow (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
