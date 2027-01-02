@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 20:11 UTC by the scrape workflow._
+_Updated 2027-01-02 20:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 20:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 88,223 | 2027-01-02T20:11 |
-| elve | 53 | 130,184 | 2027-01-02T20:10 |
+| amvgg | 53 | 88,411 | 2027-01-02T20:15 |
+| elve | 53 | 130,205 | 2027-01-02T20:16 |
 
-## AMVGG completed trades: 267,454 total
+## AMVGG completed trades: 267,509 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,465 |
+| 2027-01-02 | 4,520 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 20:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 20:06 | **Robloxian225579542**:  | **neonmunchkincat**:  |
-| 20:06 | **TAPOK217**:  | **LagnerVove**:  |
-| 20:06 | **iihavepotatowifii**:  | **xdParad1se**:  |
-| 20:06 | **EarthStereo**:  | **krishold3r**:  |
-| 20:06 | **Robinesmino**:  | **POKU123321**:  |
-| 20:06 | **anutik_awesome**:  | **olegmango70**:  |
-| 20:06 | **AKI10PLAY**:  | **POKU123321**:  |
-| 20:06 | **Kids_535353**:  | **bxllqve**:  |
-| 20:06 | **rxberta_01**:  | **anette23458**:  |
-| 20:06 | **Lola_Love5586**:  | **Aslie_17**:  |
-| 20:06 | **Kathleen_Zero1094**:  | **sigmaizzmailovvvv2**:  |
-| 20:06 | **dwowey**:  | **XSad_CharaX**:  |
-| 20:06 | **moosemilkgod35**:  | **3anyda_xd**:  |
-| 20:06 | **idkhowtosleepreturns**:  | **blaveszx**:  |
-| 20:06 | **yReehxz**:  | **kiraaqqw**:  |
+| 20:15 | **ElFigogioALT**:  | **SerahStarWGF**:  |
+| 20:15 | **aleonio_ses**:  | **chrissalvador13**:  |
+| 20:15 | **viksksq**:  | **bluedolphinnx**:  |
+| 20:15 | **lapotaxie_ECM**:  | **Hanabi_GaminY2**:  |
+| 20:15 | **anutik_awesome**:  | **1uvnyny**:  |
+| 20:15 | **deidara_saijo28**:  | **Fan_iNoobasya**:  |
+| 20:15 | **loafactory**:  | **TWISTED_BLISSED**:  |
+| 20:15 | **0002callum**:  | **mandarinka1982763**:  |
+| 20:15 | **Fan_iNoobasya**:  | **st3fa74**:  |
+| 20:15 | **amvggalt1**:  | **keisha_123654**:  |
+| 20:15 | **ana567go5**:  | **zhenixx12**:  |
+| 20:15 | **l_nUvUn**:  | **Diana_64sd**:  |
+| 20:15 | **Mal_KG**:  | **bosin3284**:  |
+| 20:15 | **more2020nin**:  | **valeteam18**:  |
+| 20:15 | **Penutbutter1567**:  | **Jansel1500**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
