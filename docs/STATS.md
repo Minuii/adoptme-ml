@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 16:56 UTC by the scrape workflow._
+_Updated 2027-01-02 17:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 16:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 81,474 | 2027-01-02T16:56 |
-| elve | 53 | 120,154 | 2027-01-02T16:55 |
+| amvgg | 53 | 81,653 | 2027-01-02T17:01 |
+| elve | 53 | 120,234 | 2027-01-02T17:01 |
 
-## AMVGG completed trades: 266,505 total
+## AMVGG completed trades: 266,522 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,516 |
+| 2027-01-02 | 3,533 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 16:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 16:56 | **Janzirra**:  | **ruralurbanmigration**:  |
-| 16:56 | **TMDung20**:  | **CukiekawaiiYT**:  |
-| 16:56 | **Say0ri_oo**:  | **qxkeiskio**:  |
-| 16:56 | **Hubxciak**:  | **123quavk**:  |
-| 16:56 | **Lipton_cats6**:  | **ezgizemfan23**:  |
-| 16:56 | **chase_ufficial1**:  | **Tal_Kazman**:  |
-| 16:56 | **SnowChannel_yt**:  | **Tal_Kazman**:  |
-| 16:56 | **OlsbySkog_314**:  | **TheAnnabelleplay0416**:  |
-| 16:56 | **Po_1ka**:  | **TheAnnabelleplay0416**:  |
-| 16:56 | **mysja8891**:  | **pixiemaay_9**:  |
-| 16:56 | **RainsoHandsome091003**:  | **qzeifnx_1**:  |
-| 16:56 | **KittysMinzis0078**:  | **Kishissa**:  |
-| 16:56 | **itsGabriel_lucky682**:  | **1SunHee1**:  |
-| 16:56 | **mateofelisunu**:  | **jagoangag14**:  |
-| 16:56 | **jrlap53**:  | **SupremeMel28**:  |
+| 17:01 | **crnzqn**:  | **TOXVeiI**:  |
+| 17:01 | **KarynaD8**:  | **fitt04_08**:  |
+| 17:01 | **auntiexleah**:  | **theyfw1mmy**:  |
+| 17:01 | **rx09338**:  | **crnzqn**:  |
+| 17:01 | **colicfo**:  | **Kamilla_milk045**:  |
+| 17:01 | **Will0w_LIGHT2021**:  | **auntiexleah**:  |
+| 17:01 | **angelhellololl**:  | **idontknowman981**:  |
+| 17:01 | **Preppy_malsie**:  | **Tal_Kazman**:  |
+| 17:01 | **luvyerh**:  | **Sigma_047706**:  |
+| 17:01 | **Thorniquelis**:  | **silly_goose12197**:  |
+| 17:01 | **MegaPoslaTV**:  | **cutielavv**:  |
+| 17:01 | **ss2kura**:  | **agyhxttrxp3**:  |
+| 17:01 | **CloudAMs**:  | **q_xqwer**:  |
+| 17:01 | **lilacjabl**:  | **hxcrtw1**:  |
+| 17:01 | **BabyBacon_PoorSad**:  | **xazinkarofl**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
