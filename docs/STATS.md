@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 14:56 UTC by the scrape workflow._
+_Updated 2027-01-02 15:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 14:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 77,283 | 2027-01-02T14:56 |
-| elve | 53 | 113,908 | 2027-01-02T14:55 |
+| amvgg | 53 | 77,465 | 2027-01-02T15:01 |
+| elve | 53 | 113,977 | 2027-01-02T15:01 |
 
-## AMVGG completed trades: 265,917 total
+## AMVGG completed trades: 265,918 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,928 |
+| 2027-01-02 | 2,929 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,7 @@ _Updated 2027-01-02 14:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 15:01 | **henrissy0**:  | **LizLoves_H**:  |
 | 14:56 | **Jassychi**:  | **as3r4phsz**:  |
 | 14:56 | **sveonghyeon**:  | **Noi1re3**:  |
 | 14:56 | **hallghostdragonfan**:  | **IIlastsy**:  |
@@ -53,7 +54,6 @@ _Updated 2027-01-02 14:56 UTC by the scrape workflow._
 | 14:56 | **katniss_drawing**:  | **Asiye042**:  |
 | 14:56 | **ajdij39wq8d**:  | **Sillymeow326**:  |
 | 14:56 | **azunvx**:  | **84x53k**:  |
-| 14:56 | **lysae_08**:  | **yeetimaheadout7**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
