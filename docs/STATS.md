@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 11:26 UTC by the scrape workflow._
+_Updated 2027-01-02 11:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 11:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 70,388 | 2027-01-02T11:25 |
-| elve | 53 | 104,549 | 2027-01-02T11:25 |
+| amvgg | 53 | 70,546 | 2027-01-02T11:30 |
+| elve | 53 | 104,602 | 2027-01-02T11:31 |
 
-## AMVGG completed trades: 265,162 total
+## AMVGG completed trades: 265,181 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,173 |
+| 2027-01-02 | 2,192 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 11:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:25 | **poortorichday32**:  | **Zolombo7**:  |
-| 11:25 | **Goodnews2013**:  | **pecrylover123**:  |
-| 11:25 | **kitty_guwwucat**:  | **Moonflower5252**:  |
-| 11:25 | **sveonghyeon**:  | **Lian_Lummi**:  |
-| 11:25 | **Puppyunicornmaster28**:  | **pecrylover123**:  |
-| 11:25 | **qzeifnx_1**:  | **hellokids6pp**:  |
-| 11:25 | **a4dworable**:  | **L17LYR0S3**:  |
-| 11:25 | **Annsjdnsnjs**:  | **sigmaizzmailovvvv2**:  |
-| 11:25 | **babya85X**:  | **Xxsunflower_watherxX**:  |
-| 11:25 | **kwonosuu**:  | **Lesli8927**:  |
-| 11:25 | **malinka560718**:  | **Cat_tyytop**:  |
-| 11:25 | **aysu_over**:  | **xaoichaanx**:  |
-| 11:25 | **Sjjauauaj**:  | **Exhowishpers**:  |
-| 11:25 | **Andreaita81**:  | **duudettes**:  |
-| 11:21 | **Azamiscrt**:  | **girlgameraaaaaaa**:  |
+| 11:30 | **Addmymainpls2332**:  | **Zolombo7**:  |
+| 11:30 | **Ladyromijuri**:  | **Caxapok_12345564**:  |
+| 11:30 | **syzvki**:  | **Fan_iNoobasya**:  |
+| 11:30 | **ZzzTrades7**:  | **L_person21**:  |
+| 11:30 | **Caveenx**:  | **Azamiscrt**:  |
+| 11:30 | **surwzz**:  | **itz_mebabyhi**:  |
+| 11:30 | **kayatplsnoawitforme**:  | **mushromsubstrate**:  |
+| 11:30 | **PixiePawsTrade**:  | **Deinabiluana**:  |
+| 11:30 | **CloakClover8169**:  | **amazon_duckhead**:  |
+| 11:30 | **tirubolapizza33**:  | **carrrrlaaaa9**:  |
+| 11:30 | **rikiiuniverse**:  | **rb_feel**:  |
+| 11:30 | **sveonghyeon**:  | **DeWoChKa_2282280**:  |
+| 11:30 | **MainInMyFriendList**:  | **i6so1**:  |
+| 11:30 | **hunterwarrior378**:  | **Tal_Kazman**:  |
+| 11:30 | **Artyrtik_GG**:  | **Tal_Kazman**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
