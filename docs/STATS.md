@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:16 UTC by the scrape workflow._
+_Updated 2027-01-02 12:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 71,963 | 2027-01-02T12:15 |
-| elve | 53 | 106,414 | 2027-01-02T12:16 |
+| amvgg | 53 | 72,301 | 2027-01-02T12:26 |
+| elve | 53 | 107,005 | 2027-01-02T12:25 |
 
-## AMVGG completed trades: 265,331 total
+## AMVGG completed trades: 265,361 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,342 |
+| 2027-01-02 | 2,372 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 12:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:15 | **Gamerqueen1255**:  | **0kayGhoul**:  |
-| 12:15 | **zeejnaa**:  | **0kayGhoul**:  |
-| 12:15 | **david_xd878**:  | **oil13452**:  |
-| 12:15 | **woeieuwq**:  | **Santan0chka**:  |
-| 12:15 | **M7XX2007**:  | **nunnulee_012310**:  |
-| 12:11 | **Allyanaph124**:  | **RemplVibe**:  |
-| 12:11 | **JN_Justamobileplayer**:  | **Maayas_17alt1**:  |
-| 12:11 | **jstforgrindx**:  | **itzz_roblox89**:  |
-| 12:11 | **Artyrtik_GG**:  | **NjOjwIvjTxQ**:  |
-| 12:11 | **revzaos**:  | **realuseris_sh191125**:  |
-| 12:11 | **Lera_253507**:  | **nafisa_ajalah**:  |
-| 12:11 | **Lera_253507**:  | **nafisa_ajalah**:  |
-| 12:11 | **Azamiscrt**:  | **gggpppgggppp1**:  |
-| 12:11 | **Azamiscrt**:  | **yummymaks12**:  |
-| 12:11 | **KunguOmgg**:  | **iloveicecream34159**:  |
+| 12:26 | **Douglasxprince**:  | **XGeorge_officialX**:  |
+| 12:26 | **Gamerqueen1255**:  | **Mumio666**:  |
+| 12:26 | **SyndromGG**:  | **kourabies31415**:  |
+| 12:26 | **Nik6329c**:  | **sigmaizzmailovvvv2**:  |
+| 12:26 | **AdamBawaaneh6**:  | **kiraLNGDF**:  |
+| 12:26 | **payungoreng**:  | **younabloxfruit**:  |
+| 12:26 | **wraithstorm2010yt**:  | **syzreenn**:  |
+| 12:26 | **rfhggtfg1**:  | **gihsyhhxuf**:  |
+| 12:26 | **Sparkling_confetti21**:  | **sveonghyeon**:  |
+| 12:26 | **Yayay8387**:  | **oda_dozaa037**:  |
+| 12:26 | **forgoteverdemon**:  | **Katkittymeowz**:  |
+| 12:26 | **sveonghyeon**:  | **hkjdgkvjvjcgs**:  |
+| 12:26 | **qwerty_67v1**:  | **PANTERASED1**:  |
+| 12:26 | **qwerty_67v1**:  | **PANTERASED1**:  |
+| 12:26 | **povelitel_kyni228**:  | **cookieuxblox**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
