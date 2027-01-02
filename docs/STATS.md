@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 03:31 UTC by the scrape workflow._
+_Updated 2027-01-02 03:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 03:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 55,093 | 2027-01-02T03:31 |
-| elve | 53 | 81,015 | 2027-01-02T03:31 |
+| amvgg | 53 | 55,430 | 2027-01-02T03:41 |
+| elve | 53 | 81,797 | 2027-01-02T03:40 |
 
-## AMVGG completed trades: 263,728 total
+## AMVGG completed trades: 263,765 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 739 |
+| 2027-01-02 | 776 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 03:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 03:30 | **cvpidbri**: Siamese Cat (FR) | **kekang217**: Aurelicorn ×4 |
-| 03:25 | **ImBrokee_0**: Ezo Flying Squirrel ×18 | **DrizzledTxffee**: Ride-A-Pet Potion |
-| 03:25 | **wasosopi**: Candicorn (FR) | **MOCHI_WOLFICECREAM**: Strawberry Hatchlings ×3 |
-| 03:25 | **Thexsunken_soulx**: Cow (FR), Strawberry Hatchlings | **Brxtvnny**: Candicorn (NFR) |
-| 03:25 | **90andproud**: Kangaroo (FR), French Bulldog (NR), Ride-A-Pet Potion | **1_1cray**: Unicorn Horn |
-| 03:25 | **MiwillyXD**: Strawberry Shortcake Bat Dragon (FR) | **GauGauSardine**: Cabbit (R), Ride-A-Pet Potion ×3 |
-| 03:25 | **MiwillyXD**: Unicorn Horn, Fallow Deer (R), Matcha Cat, Many Mackerel (R), Butter Knife, Cotton Candy Hat | **mewklekittys**: Strawberry Shortcake Bat Dragon (FR) |
-| 03:25 | **iconicdollist**: Border Collie (MFR), Candicorn (MFR) | **Mhtrading**: Chocolate Chip Bat Dragon (MFR) |
-| 03:25 | **Isaticas**: Owl (FR), Unicorn Horn ×2, Rain Cloud Hat, Toaster Hat, Unicorn (N), Haetyphoon | **nabozari112**: Frost Dragon (FR) |
-| 03:25 | **haileyamvvtrading**: Goose (NFR), Turtle (NFR), Chocolate Dutch Guinea Pig (MFR) | **pinky_96702**: Balloon Unicorn (FR) |
-| 03:25 | **ChanftChou**: Matcha Cat, Ride-A-Pet Potion ×4, Fly-A-Pet Potion ×3 | **littleeharpseals**: Munchkin Cat, Chocolate Dutch Guinea Pig |
-| 03:25 | **Tates1ush**: Giant Panda (FR), Dire Wolf (N) | **voidfaiiryxo**: Cow (FR), Siamese Cat, Mini Pig (FR), Slime (MFR), Strawberry Hatchlings, Groundhog (R), Glormy Hound, White Amazon (NR) |
-| 03:25 | **C2222BA**: Ride-A-Pet Potion | **clalouetciedh**: Ezo Flying Squirrel ×18 |
-| 03:25 | **MusiaPushin**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×18 |
-| 03:25 | **paigethepanda3341**: Strawberry Penguin (FR) | **heladitoooUnU**: Fly-A-Pet Potion ×4 |
+| 03:41 | **sleepyymichael**: Turtle (FR) | **augustqueen12**: Strawberry Tortle (FR), Strawberry Hatchlings (R) |
+| 03:36 | **sveonghyeon**: Reindeer Dragon ×18 | **thefrands3**: Ride-A-Pet Potion |
+| 03:36 | **TrikruRise**: Rainbow Dragon (NFR) | **atracttion**: Diamond Hamster (NR) |
+| 03:36 | **lwllyxxyAlt**: Wolf (MR) | **wwafawdwg_70**: Strawberry Hatchlings |
+| 03:36 | **carlovalencia08**: Crystal Egg ×18 | **Gabo_XD202**: Ride-A-Pet Potion |
+| 03:36 | **Brainrot_rebird**: Munchkin Cat (MFR), Spring Bunny Hood | **slaypookieperspn**: Tortuga de la Isla (MFR) |
+| 03:36 | **Ryomen_SukunaFAV**: Cabbit (FR) | **KaiSevyn**: Cow (FR), Ride-A-Pet Potion ×3 |
+| 03:36 | **jeIIyouus**: Frost Fury (R), Ride-A-Pet Potion ×2 | **U_uogty**: Strawberry Hatchlings |
+| 03:36 | **add1wxDDD**: Goose (R), Arctic Fox (R), Munchkin Cat ×2, Halo, Kangaroo (FR) ×2, Fly-A-Pet Potion | **sassy_queen123470**: Crow (FR) |
+| 03:36 | **maplesinautumn**: Reindeer Dragon ×10 | **Nevaeh_sxfte**: Ride-A-Pet Potion |
+| 03:36 | **xHaiitsAlexax**: Strawberry Penguin (MFR), French Bulldog (MFR), Tortoiseshell Guinea Pig (R) | **ush102738**: Jellyfish (MFR), Kiwi Kiwi |
+| 03:36 | **Thecupofkindness**: Harp Seal (NR) | **002COVE**: Spring Bunny Hood, Fly-A-Pet Potion |
+| 03:36 | **jaaydaxox**: Matcha Cat, Frostbite Bear, Ride-A-Pet Potion ×4 | **JellaBean13**: Pig (R) |
+| 03:36 | **exlopal**: Balloon Unicorn (NFR), Cryptid (MFR), Haetae (NFR), Unicorn Horn | **kaibodydump**: Balloon Unicorn (MFR), Spring Bunny Hood, Spring Bunny Nose, Goth Shoes, Dumpling Friend Hat |
+| 03:36 | **Iluvcatstheyarekool**: Strawberry Shortcake Bat Dragon (FR), Turtle (FR), Candicorn (R), Puffin (NFR) | **Zetk_y**: Cryptid (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
