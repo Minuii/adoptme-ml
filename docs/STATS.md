@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 08:01 UTC by the scrape workflow._
+_Updated 2027-01-02 08:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 08:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 63,857 | 2027-01-02T08:01 |
-| elve | 53 | 94,653 | 2027-01-02T08:01 |
+| amvgg | 53 | 64,173 | 2027-01-02T08:11 |
+| elve | 53 | 95,325 | 2027-01-02T08:10 |
 
-## AMVGG completed trades: 264,498 total
+## AMVGG completed trades: 264,531 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,509 |
+| 2027-01-02 | 1,542 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 08:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:56 | **cwutiiestars**: Unicorn Ducky (M) | **IIIJavixIII**: Reindeer Dragon ×6 |
-| 07:56 | **ivyanna303**: Alpaca (R) | **q7ulv**: Shark Puppy (R), Siamese Cat |
-| 07:56 | **Zombie201597**: Werewolf (R) | **kennybear143**: Aestus (NFR), Ride-A-Pet Potion |
-| 07:56 | **bl00Dsp11t**: Holly Moth ×16 | **cutykitty0521**: Holly Moth (M) |
-| 07:56 | **U_sulla**: Ride-A-Pet Potion ×3 | **qlltm**: Woodpecker (M) |
-| 07:56 | **lumenscents**: Crow (FR) | **kaylamicmi**: Shark Puppy (MFR), 2022 Birthday Party Horn, Toaster Hat |
-| 07:56 | **terribleteddyy**: Harp Seal (NR), Harp Seal (N), Ride-A-Pet Potion ×7 | **melv0nn**: Border Collie (R), Bready Necklace |
-| 07:56 | **Thorniquelis**: Ride-A-Pet Potion | **vlv_var1kiz1488868**: Snowshoe Hare (M) ×2 |
-| 07:56 | **ziasantos12**: Munchkin Cat (NR), Amami Rabbit (N) | **vcti05**: Harp Seal (MR), Christmas Pudding Pup (NR) |
-| 07:56 | **02_Hxl**: Kangaroo (FR) | **avery_slayseveryday**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion ×4 |
-| 07:56 | **SeanThePrawn99**: Mini Pig (FR) | **catbonbon23**: Arctic Reindeer (FR) |
-| 07:56 | **C2222BA**: Ride-A-Pet Potion ×8, Gemstone Egg | **ItsxCloud5**: Aurelicorn |
-| 07:56 | **zeejnaa**: Strawberry Tortle (NR), Cow (FR), Ice Cream Hermit Crab (NFR) | **Hikonik**: Buzzing Honeypot Hat |
-| 07:56 | **SonyaEvelina**: Otter (N), Mouse (N), Garden Snake (N), Galapagos Sea Lion (N) ×2, Ant (N), Black Tiger (M), Clumpty (N) | **the3reveng**: Ride-A-Pet Potion |
-| 07:56 | **isabella68078**: Evil Unicorn, Ride-A-Pet Potion | **Sadochok_456**: Evil Unicorn (FR) |
+| 08:11 | **muniradypa**:  | **eniaska_4**:  |
+| 08:11 | **taburetkablo**:  | **Pookiewookiebbg4**:  |
+| 08:11 | **Sp01l_M1lk**:  | **chuchuontopfr**:  |
+| 08:11 | **Xofrog00X**:  | **08catman07**:  |
+| 08:11 | **xRayTheRavenx**:  | **08catman07**:  |
+| 08:11 | **ZapotLuckya1364**:  | **08catman07**:  |
+| 08:11 | **Shqmpraises**:  | **pecrylover123**:  |
+| 08:11 | **pacetes41**:  | **dulzvra**:  |
+| 08:11 | **Mimi_gamerw**:  | **LIKAN_0410**:  |
+| 08:11 | **wiixiq0**:  | **rhdsfgdhdd**:  |
+| 08:11 | **Doory_Dolly**:  | **lamurrrrka**:  |
+| 08:11 | **Pegasus16gamer**:  | **llioed30**:  |
+| 08:11 | **The_WindowCleaner**:  | **LeviSquad2009**:  |
+| 08:11 | **Drkitkat79**:  | **z1_u1**:  |
+| 08:11 | **knaf_198**:  | **yeyey66hevj**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
