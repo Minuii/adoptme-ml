@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 14:16 UTC by the scrape workflow._
+_Updated 2027-01-02 14:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 14:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 75,943 | 2027-01-02T14:15 |
-| elve | 53 | 111,935 | 2027-01-02T14:15 |
+| amvgg | 53 | 76,250 | 2027-01-02T14:25 |
+| elve | 53 | 112,579 | 2027-01-02T14:25 |
 
-## AMVGG completed trades: 265,749 total
+## AMVGG completed trades: 265,765 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,760 |
+| 2027-01-02 | 2,776 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 14:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:15 | **sharmine_langs**:  | **sorabunnies**:  |
-| 14:15 | **0bx_vrani**:  | **fashiongirl_2013**:  |
-| 14:15 | **mkefde**:  | **kajaterezka**:  |
-| 14:15 | **chocolattechu**:  | **xXVini_PyfXx**:  |
-| 14:15 | **marketkaaa_11**:  | **PIKM_lol**:  |
-| 14:15 | **Azamiscrt**:  | **wertyasd123erty523t**:  |
-| 14:15 | **kasandree**:  | **ReraFinny**:  |
-| 14:15 | **Car1os_xd**:  | **idk2234283**:  |
-| 14:15 | **t0mbston2e**:  | **adoptmeamvgg2**:  |
-| 14:15 | **11kpr**:  | **arseniylolol**:  |
-| 14:15 | **RealVeronnisaa**:  | **dylanhyperfan1000**:  |
-| 14:15 | **Maayas_17alt1**:  | **Iheartwho9**:  |
-| 14:15 | **Miss_lol636**:  | **KZ_cula**:  |
-| 14:15 | **C1NN4M4R0LLF0R3V3R**:  | **kajaterezka**:  |
-| 14:15 | **CuteBoyJian**:  | **sheepwoman128**:  |
+| 14:26 | **Azamiscrt**:  | **KinaToons**:  |
+| 14:26 | **maryaltacc_02**:  | **Tal_Kazman**:  |
+| 14:26 | **RoseyFlower173**:  | **Cut_Soyul**:  |
+| 14:26 | **mm2FORever374**:  | **idk2234283**:  |
+| 14:26 | **foreverbelief**:  | **FFGTY_243**:  |
+| 14:26 | **PRODAZA_STARPETS**:  | **PranksterSR**:  |
+| 14:26 | **fluffyunicorns_932**:  | **partynextd1oor**:  |
+| 14:26 | **glormyvoid**:  | **DVSeyb**:  |
+| 14:26 | **Michselel**:  | **shevqn**:  |
+| 14:26 | **deadlylifty**:  | **partynextd1oor**:  |
+| 14:26 | **maxwertaq**:  | **profanenesss**:  |
+| 14:26 | **kach0wya**:  | **dessertsanddrinks**:  |
+| 14:26 | **PrincessA1496**:  | **Buzzy_XDCutie**:  |
+| 14:26 | **AsherUwUCloe**:  | **milka2137396**:  |
+| 14:26 | **Padoudoudou**:  | **melanyiscoollol**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
