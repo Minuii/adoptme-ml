@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 05:31 UTC by the scrape workflow._
+_Updated 2027-01-02 05:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 05:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 59,140 | 2027-01-02T05:31 |
-| elve | 53 | 87,239 | 2027-01-02T05:31 |
+| amvgg | 53 | 59,441 | 2027-01-02T05:41 |
+| elve | 53 | 87,888 | 2027-01-02T05:40 |
 
-## AMVGG completed trades: 264,074 total
+## AMVGG completed trades: 264,105 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,085 |
+| 2027-01-02 | 1,116 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 05:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:31 | **deftgytq**: Zodiac Minion Egg, Squid, Diamond Unicorn | **Cookiemonster56186**: Ride-A-Pet Potion |
-| 05:31 | **ghostedfawn**: Giraffe (NFR), Strawberry Hatchlings (NFR), Lion (NFR), Fallow Deer (FR), Apple Owl (MR) | **Mhtrading**: Cryptid (MFR) |
-| 05:31 | **mia123alic**: Retired Egg ×10 | **KufoXD**: Kiwi Kiwi |
-| 05:31 | **ade_linzzz0**: Pom Pom Lemming (M) | **purplekitty_emerald**: Ride-A-Pet Potion |
-| 05:31 | **chelsearblx1**: Fly-A-Pet Potion | **P00L_UN1C0RNFL0T13**: Ride-A-Pet Potion ×2 |
-| 05:31 | **y_fluttershy**: Lava Dragon (MFR) | **Masiyiko**: Goose |
-| 05:31 | **Kailaffie**: Cabbit, Peppermint Penguin (FR), Sugar Glider (R), Undead Jousting Horse (FR), Strawberry Tortle, Aurora Fox (NR), Tanuki (MR), Jousting Horse (R), Maneki-Neko (NFR) | **manucraftyt01tina**: Parrot (FR) |
-| 05:31 | **jjjerrke12**: Pain au Chat ×18 | **daniel_plays2122011**: Ride-A-Pet Potion ×3 |
-| 05:31 | **zeiholds**: Ride-A-Pet Potion ×7 | **007adoptmeplayer**: Aurelicorn |
-| 05:31 | **1vkx3**: Zombie Wolf (MFR), Flamingo (FR), Flamingo, Arctic Fox (FR) | **purrriito**: Groundhog (MFR) |
-| 05:31 | **Alisablack295724**: Ride-A-Pet Potion ×2 | **Girlslikeoalt1**: Pet Handler Pro Certificate |
-| 05:31 | **chelsearblx1**: Sea Skeleton Panda (M), Dracula Parrot, Halloween Golden Mummy Cat | **Bowties007**: Ride-A-Pet Potion ×2 |
-| 05:31 | **AquaSplash_0**: Glormy Leo (MFR) | **FlamingoJunior4594**: Dalmatian (FR) |
-| 05:31 | **roykingoftheworld**: Cerberus, King Bee (NFR), Skelicorn (N), Dire Wolf (N), Evil Basilisk (NFR), Little Lamb (MR), Lamb (R) | **Kaziee233**: Aurelicorn |
-| 05:31 | **Cofia_loo**: Ride-A-Pet Potion ×17 | **maplesinautumn**: Fly-A-Pet Potion ×9, Blue Betta Fish |
+| 05:36 | **Max_game751**: Pupcake (MR), Pancake Stack | **unicornsparkle20097**: Blue Ringed Octopus (MFR) |
+| 05:36 | **Katkittymeowz**: Tiny Wings | **everyoneloveztyler**: Hare (NR) |
+| 05:36 | **Omsugra**: Pig (R) | **sarahjim200**: Halloween White Ghost Dragon (NFR) |
+| 05:36 | **pranavsen**: Fly-A-Pet Potion ×2 | **bvyarr**: Dragon Train |
+| 05:36 | **SilaEnte**: Orange Butterfly, White Amazon, Moon Rabbit, Pretty Pony, Winged Horse, Blue Ringed Octopus, Squid, Baku, Happy Duckling, Musk Ox | **ratatyu345gg**: Field Mouse (FR) |
+| 05:36 | **SupercoolAliyah5**: Hare (MFR) | **Alxqluvs92**: Unicorn Horn ×2 |
+| 05:36 | **Zitzephyr**: Snowy Bear (M) ×2 | **Immunity_Lori**: Ride-A-Pet Potion |
+| 05:36 | **nuggets0162**: Ride-A-Pet Potion | **Omsugra**: Crystal Egg ×18 |
+| 05:36 | **CuzImMrsDNA1**: Fly-A-Pet Potion | **P00L_UN1C0RNFL0T13**: Ride-A-Pet Potion ×2 |
+| 05:36 | **hijirivs**: Golden Lettuce | **Omsugra**: Moose Calf |
+| 05:36 | **Krewfram**: Fly-A-Pet Potion | **P00L_UN1C0RNFL0T13**: Ride-A-Pet Potion ×2 |
+| 05:36 | **hello_oliya**: Fly-A-Pet Potion, Koi Carp | **XxStxrly123yt**: Ride-A-Pet Potion ×2 |
+| 05:36 | **Cry_Baby022**: Snowshoe Hare (M) | **GamerGirl_funneh16**: Ride-A-Pet Potion |
+| 05:36 | **exlopal**: Pupcake (MFR), Dragonfruit Fox (MFR), Tiny Wings, Goth Shoes | **Amzner126**: Alpaca (FR), Bunny Swirl (MFR) |
+| 05:36 | **codasty15**: Panda (NFR), Fly-A-Pet Potion, Ride-A-Pet Potion ×6 | **St0rmy0100**: Arctic Fox (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
