@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 18:46 UTC by the scrape workflow._
+_Updated 2027-01-02 18:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 18:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 85,287 | 2027-01-02T18:45 |
-| elve | 53 | 125,484 | 2027-01-02T18:46 |
+| amvgg | 53 | 85,630 | 2027-01-02T18:56 |
+| elve | 53 | 126,185 | 2027-01-02T18:55 |
 
-## AMVGG completed trades: 267,027 total
+## AMVGG completed trades: 267,082 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 4,038 |
+| 2027-01-02 | 4,093 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 18:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 18:45 | **Antrea14321**:  | **iliriano0**:  |
-| 18:45 | **Sundaymeto**:  | **MGtraxx2**:  |
-| 18:45 | **000200AMS**:  | **Juuul77**:  |
-| 18:45 | **gosyll189**:  | **sharksrskary**:  |
-| 18:45 | **silly_goose12197**:  | **Isa_Belle36**:  |
-| 18:45 | **XLena_HarzerX**:  | **anxvtmiau**:  |
-| 18:45 | **manucraftyt01tina**:  | **llanprolol1**:  |
-| 18:45 | **Lumina20265**:  | **podkradyla666**:  |
-| 18:45 | **manucraftyt01tina**:  | **aangeldollyy**:  |
-| 18:45 | **silkenrainfall**:  | **jauzyp**:  |
-| 18:45 | **Manheehj_123**:  | **droppedmycase**:  |
-| 18:45 | **Kittenlovergerry**:  | **manucraftyt01tina**:  |
-| 18:45 | **cjut1i**:  | **kolbasca_top**:  |
-| 18:41 | **Icy_gacha1**:  | **vaporeonxD300**:  |
-| 18:41 | **akeks_74**:  | **tendhjzjbzasb_new**:  |
+| 18:56 | **muniradypa**:  | **Bunny_189659**:  |
+| 18:56 | **gigikent7**:  | **sss0und**:  |
+| 18:56 | **Lemon_lol013**:  | **dreamingxmaddiee**:  |
+| 18:56 | **67sohb**:  | **drakeoffc_moimyzh**:  |
+| 18:56 | **ralphEnzoM**:  | **Samykmr**:  |
+| 18:56 | **jhlostss**:  | **Callme_Mary45**:  |
+| 18:56 | **Shqmpraises**:  | **XMARSS557**:  |
+| 18:56 | **szoozin**:  | **HahaTigrica**:  |
+| 18:56 | **Kxxr9**:  | **ruralurbanmigration**:  |
+| 18:56 | **florence_23111**:  | **xxX_LunaxxxX00**:  |
+| 18:56 | **trinidad9301**:  | **Lucika5hun**:  |
+| 18:56 | **Thebossoflaughter**:  | **AD0RAB11E**:  |
+| 18:56 | **Vxxtykorx**:  | **Preppypig027**:  |
+| 18:56 | **Sonya73p**:  | **Nikito4ka_mm2**:  |
+| 18:56 | **Stopan820**:  | **murshroom6**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
