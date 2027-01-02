@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 14:41 UTC by the scrape workflow._
+_Updated 2027-01-02 14:46 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 14:41 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 76,758 | 2027-01-02T14:41 |
-| elve | 53 | 113,239 | 2027-01-02T14:40 |
+| amvgg | 53 | 76,933 | 2027-01-02T14:45 |
+| elve | 53 | 113,296 | 2027-01-02T14:46 |
 
-## AMVGG completed trades: 265,832 total
+## AMVGG completed trades: 265,880 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,843 |
+| 2027-01-02 | 2,891 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 14:41 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:41 | **krytoutwix**:  | **Violettaavocado**:  |
-| 14:41 | **Super_beliy**:  | **Violettaavocado**:  |
-| 14:41 | **Ariana_Gamer1st**:  | **rainbow72679**:  |
-| 14:41 | **Varenik_126735**:  | **Violettaavocado**:  |
-| 14:41 | **Egorgoric13**:  | **UULIXA42**:  |
-| 14:41 | **Xv_re**:  | **Elf_Deme**:  |
-| 14:41 | **aslynxyx**:  | **xgxbr1ellex**:  |
-| 14:41 | **V4mp_1respitt**:  | **kajaterezka**:  |
-| 14:41 | **henrissy0**:  | **lolip109300qp**:  |
-| 14:41 | **Po_1ka**:  | **Formitegamer749**:  |
-| 14:41 | **A1603_roblox**:  | **Azamiscrt**:  |
-| 14:41 | **sacphie**:  | **3L1EE**:  |
-| 14:41 | **bazychko**:  | **rh_alt89**:  |
-| 14:41 | **glazedbunniis**:  | **roblox_user_6159804848**:  |
-| 14:41 | **lttlstbunni**:  | **retrywe24**:  |
+| 14:45 | **Ethtown123**:  | **Siren_AriaBlaze**:  |
+| 14:45 | **Koushik810**:  | **seresMiranda**:  |
+| 14:45 | **luna_amalthea**:  | **Iluvcatstheyarekool**:  |
+| 14:45 | **wwexank**:  | **janeiro44martim**:  |
+| 14:45 | **Tsukkii_0011**:  | **ghhghfhr5777**:  |
+| 14:45 | **L0rD1306**:  | **LizLoves_H**:  |
+| 14:45 | **Jacob789977**:  | **ugl4st3phan**:  |
+| 14:45 | **silkenrainfall**:  | **Cxydznn**:  |
+| 14:45 | **trapledy31**:  | **kualitibo**:  |
+| 14:45 | **SlimeImSlime**:  | **oil13452**:  |
+| 14:45 | **heaven_beside**:  | **katosika124**:  |
+| 14:45 | **kyellie_gurll**:  | **Xbonbonx006**:  |
+| 14:45 | **XGhoul_SonX**:  | **Kittyqueen052411**:  |
+| 14:45 | **JuhhxDoll**:  | **maxwertaq**:  |
+| 14:45 | **Alexnaza82**:  | **Ad0ptm3_g1ve**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
