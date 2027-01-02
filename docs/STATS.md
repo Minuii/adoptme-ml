@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 11:16 UTC by the scrape workflow._
+_Updated 2027-01-02 11:26 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 11:16 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 70,075 | 2027-01-02T11:15 |
-| elve | 53 | 103,909 | 2027-01-02T11:15 |
+| amvgg | 53 | 70,388 | 2027-01-02T11:25 |
+| elve | 53 | 104,549 | 2027-01-02T11:25 |
 
-## AMVGG completed trades: 265,112 total
+## AMVGG completed trades: 265,162 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,123 |
+| 2027-01-02 | 2,173 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 11:16 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 11:11 | **sveonghyeon**:  | **SnowToRiches**:  |
-| 11:11 | **sveonghyeon**:  | **SnowToRiches**:  |
-| 11:11 | **Deryn_02**:  | **nafilow**:  |
-| 11:11 | **nafilow**:  | **helpfulbento**:  |
-| 11:11 | **CHENTyz**:  | **frogi_luuu**:  |
-| 11:11 | **xItzBirdTamerx**:  | **Sendjiy**:  |
-| 11:11 | **ayeshaariana2409**:  | **Fingar7177**:  |
-| 11:11 | **bad_boss1235**:  | **Pandalovedogss**:  |
-| 11:11 | **rabbit0910114**:  | **Muamore_4668**:  |
-| 11:11 | **Talia_Tulip123**:  | **KotMonster7**:  |
-| 11:06 | **Xxsunflower_watherxX**:  | **msFox_Dasha**:  |
-| 11:06 | **marketkaaa_11**:  | **Miasgossping**:  |
-| 11:06 | **KLASSHO_MHE2ACC2**:  | **gensuhaxx**:  |
-| 11:06 | **Flyjenta**:  | **Cutieunicorn56798**:  |
-| 11:06 | **Saji_Ls**:  | **SnowToRiches**:  |
+| 11:25 | **poortorichday32**:  | **Zolombo7**:  |
+| 11:25 | **Goodnews2013**:  | **pecrylover123**:  |
+| 11:25 | **kitty_guwwucat**:  | **Moonflower5252**:  |
+| 11:25 | **sveonghyeon**:  | **Lian_Lummi**:  |
+| 11:25 | **Puppyunicornmaster28**:  | **pecrylover123**:  |
+| 11:25 | **qzeifnx_1**:  | **hellokids6pp**:  |
+| 11:25 | **a4dworable**:  | **L17LYR0S3**:  |
+| 11:25 | **Annsjdnsnjs**:  | **sigmaizzmailovvvv2**:  |
+| 11:25 | **babya85X**:  | **Xxsunflower_watherxX**:  |
+| 11:25 | **kwonosuu**:  | **Lesli8927**:  |
+| 11:25 | **malinka560718**:  | **Cat_tyytop**:  |
+| 11:25 | **aysu_over**:  | **xaoichaanx**:  |
+| 11:25 | **Sjjauauaj**:  | **Exhowishpers**:  |
+| 11:25 | **Andreaita81**:  | **duudettes**:  |
+| 11:21 | **Azamiscrt**:  | **girlgameraaaaaaa**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
