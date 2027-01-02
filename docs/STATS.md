@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2027-01-02 15:11 UTC by the scrape workflow._
+_Updated 2027-01-02 15:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
 | elve | 80 | 2026-11-11T1036Z | 2027-01-02T0016Z |
-| amvgg | 206 | 2026-11-11T1036Z | 2027-01-02T1416Z |
+| amvgg | 207 | 2026-11-11T1036Z | 2027-01-02T1516Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 77,815 | 2027-01-02T15:11 |
-| elve | 53 | 114,665 | 2027-01-02T15:11 |
+| amvgg | 53 | 78,008 | 2027-01-02T15:15 |
+| elve | 53 | 114,688 | 2027-01-02T15:16 |
 
-## AMVGG completed trades: 265,973 total
+## AMVGG completed trades: 266,004 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,984 |
+| 2027-01-02 | 3,015 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 15:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:11 | **Pdclnx**:  | **Alina_IdkxP**:  |
-| 15:11 | **rundomboyy**:  | **Syriktt**:  |
-| 15:11 | **calampianojames**:  | **dannysniche**:  |
-| 15:11 | **syavcas**:  | **ugl4st3phan**:  |
-| 15:11 | **sveonghyeon**:  | **FedoraQuins**:  |
-| 15:11 | **trapledy31**:  | **1uvnyny**:  |
-| 15:11 | **aintjaeyun**:  | **sleepysmi**:  |
-| 15:11 | **atweakk**:  | **quinniaqila**:  |
-| 15:11 | **ira_main**:  | **10kx_xk10**:  |
-| 15:11 | **carlssweetbunnii**:  | **qwlliix**:  |
-| 15:11 | **SimpleCookie_Ash**:  | **MySalamixxx**:  |
-| 15:11 | **zakytakynooob**:  | **amvggalt1**:  |
-| 15:11 | **SlimeImSlime**:  | **astra_ww8**:  |
-| 15:11 | **Flyjenta**:  | **Okotbro2**:  |
-| 15:11 | **chipsyZdupy183**:  | **Skyligtknight**:  |
+| 15:15 | **heltobrex**:  | **Isevyra**:  |
+| 15:15 | **artemihhx**:  | **Doggylovertucker**:  |
+| 15:15 | **2i2al**:  | **Tolsti131**:  |
+| 15:15 | **V4mp_1respitt**:  | **2i2al**:  |
+| 15:15 | **iamnotvanzzz**:  | **tigerriel12**:  |
+| 15:15 | **donnotinteract**:  | **any_del1**:  |
+| 15:15 | **River7812017**:  | **101DIlqn**:  |
+| 15:15 | **Gamerqueen1255**:  | **scr_6am**:  |
+| 15:15 | **sweet_blxssomtree**:  | **polopolopilaes**:  |
+| 15:15 | **Siredkatty**:  | **savhrtlocket**:  |
+| 15:15 | **545364536vc**:  | **Tal_Kazman**:  |
+| 15:15 | **12kyanni12k**:  | **altothirdacc**:  |
+| 15:15 | **syavcas**:  | **kajaterezka**:  |
+| 15:15 | **Nastikstanos_2018**:  | **02_Hxl**:  |
+| 15:15 | **sigm1_1488**:  | **UwU11ks**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
