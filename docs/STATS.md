@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:56 UTC by the scrape workflow._
+_Updated 2027-01-02 13:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 73,277 | 2027-01-02T12:56 |
-| elve | 53 | 108,362 | 2027-01-02T12:55 |
+| amvgg | 53 | 73,427 | 2027-01-02T13:01 |
+| elve | 53 | 108,441 | 2027-01-02T13:01 |
 
-## AMVGG completed trades: 265,458 total
+## AMVGG completed trades: 265,487 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,469 |
+| 2027-01-02 | 2,498 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 12:56 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:56 | **EchoXQQSpark11182**:  | **KazzuhaaAzz**:  |
-| 12:56 | **Hel_a1na**:  | **triplepizzateambruh**:  |
-| 12:56 | **Its_niginax**:  | **zakroi_ROT8ZAU**:  |
-| 12:56 | **kasistrek**:  | **Alisenok010**:  |
-| 12:56 | **Fiomo0n**:  | **florellyqcca**:  |
-| 12:56 | **Cutiexbooo**:  | **vpzqik**:  |
-| 12:56 | **Azamiscrt**:  | **wraithstorm2010yt**:  |
-| 12:56 | **vladmir175**:  | **Lesli8927**:  |
-| 12:56 | **a_r1a0**:  | **Azamiscrt**:  |
-| 12:56 | **luna_amalthea**:  | **smaIIstpaws**:  |
-| 12:56 | **poteryalakk_denchick**:  | **Zuminkikiki**:  |
-| 12:56 | **rhyzicakesss**:  | **doyoumissmyloveyet**:  |
-| 12:56 | **PU7FN**:  | **KureeshkaXD**:  |
-| 12:56 | **ii_q0wtn**:  | **Ivy_off540**:  |
-| 12:56 | **M7XX2007**:  | **C0xrbin**:  |
+| 13:01 | **viellynnnn**:  | **sleepysmi**:  |
+| 13:01 | **lunazayas12**:  | **realuseris_sh191125**:  |
+| 13:01 | **MrUGCfashion**:  | **sacphie**:  |
+| 13:01 | **Pxrozcoyg**:  | **Akeem8903133333**:  |
+| 13:01 | **E_mmaCrystal3004**:  | **0ri3lpretties**:  |
+| 13:01 | **tyviull**:  | **BiGBoi050**:  |
+| 13:01 | **inkyinkmachine**:  | **qwelxzz**:  |
+| 13:01 | **Azamiscrt**:  | **Monster_chee**:  |
+| 13:01 | **Gamerqueen1255**:  | **ssofiiiaa997**:  |
+| 13:01 | **rainthatxx**:  | **sleepysmi**:  |
+| 13:01 | **GGstan14**:  | **gigikent7**:  |
+| 13:01 | **lowsquaree**:  | **Itztassi2**:  |
+| 13:01 | **AerialVix**:  | **Azamiscrt**:  |
+| 13:01 | **mumiowwi**:  | **KazzuhaaAzz**:  |
+| 13:01 | **Sillykily0**:  | **smaIIstpaws**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
