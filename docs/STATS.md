@@ -1,26 +1,26 @@
 # Collected data
 
-_Updated 2027-01-02 00:11 UTC by the scrape workflow._
+_Updated 2027-01-02 00:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
 | Source | Snapshots | First | Latest |
 |---|---|---|---|
-| elve | 79 | 2026-11-11T1036Z | 2026-12-31T2316Z |
+| elve | 80 | 2026-11-11T1036Z | 2027-01-02T0016Z |
 | amvgg | 205 | 2026-11-11T1036Z | 2027-01-01T1916Z |
 
 ## Offers (trade listings) collected by the bot
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 47,770 | 2027-01-02T00:11 |
-| elve | 53 | 70,781 | 2027-01-02T00:10 |
+| amvgg | 53 | 47,967 | 2027-01-02T00:15 |
+| elve | 53 | 70,807 | 2027-01-02T00:16 |
 
-## AMVGG completed trades: 263,038 total
+## AMVGG completed trades: 263,063 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 49 |
+| 2027-01-02 | 74 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,41 +39,41 @@ _Updated 2027-01-02 00:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 00:06 | **smaIIstpaws**: Gummy Guana (M), Mexican Wolf (M), Granny Wolf (N) | **xxxPoZiTiBxxx**: Ride-A-Pet Potion |
-| 00:06 | **AzureMinesAreCool**: Ride-A-Pet Potion | **Azamiscrt**: Angelic Mistletroll (N) ×7 |
-| 00:06 | **Azamiscrt**: Angelic Mistletroll (N) ×7 | **monte_mt3OwO**: Ride-A-Pet Potion |
-| 00:06 | **st4r_eviexox**: Ninja Monkey (MFR), Water Rabbit (MR), Snowball Pet (MFR), Business Monkey (MFR) | **lxcvies**: Dragonfruit Fox (MFR), Lamb (MFR) |
-| 00:06 | **Jorge4985**: Bush Elephant (FR) | **w_dvni**: Flash Weasel, Flaming Fox (R), Ice Cream Hermit Crab ×2, Kookaburra, Puffin, Turkey, Polar Bear |
-| 00:06 | **st4r_eviexox**: Lion Cub (MFR), Red Dutch Guinea Pig (MFR) | **Marilynbrandt662**: Ninja Monkey (MFR), Dango Penguins (MFR), Zombie Wolf (MR), Toy Monkey (MFR), Chicken (MFR), Sushi Penguin (MFR), Business Monkey (MFR), Water Rabbit (MR), Sasquatch (MFR) |
-| 00:06 | **KiaXias**: Red Dutch Guinea Pig (MFR) | **st4r_eviexox**: Apple Owl (MFR), Peach Owl (MFR), Slimingo (MFR), Shark (MFR), Flower Power Duckling (MFR) |
-| 00:06 | **Lyn_me1**: Christmas Pudding Pup (R) | **M4RM4R20**: Christmas Pudding Pup |
-| 00:06 | **5nudkr1m**: Sushi Penguin (R), Birthday Butterfly 2024 (R) | **wlwlovs_77**: Fly-A-Pet Potion |
-| 00:06 | **SillyStarglow**: Snowball Pug (M), Angus Cow (M) | **cxastlez**: Lebkuchilla ×5 |
-| 00:06 | **clalouetciedh**: Dragonfly ×18 | **MegaPoslaTV**: Ride-A-Pet Potion |
-| 00:06 | **8cherri**: Leopard Cat (MFR), Bunny Swirl (M), Toaster Hat, Ice Cream Cone Hat, Pink Heart Glasses | **ANGELC20695**: Peppermint Penguin (FR) |
-| 00:06 | **hikaow1w**: Fly-A-Pet Potion ×3, Ride-A-Pet Potion ×5, Cerberus (R) | **Miner_Beast34**: Pig |
-| 00:06 | **ThatgirlAyano**: Strawberry Shortcake Bat Dragon (NFR) | **gt86yiu57tud5uw4ufy**: Cryptid (FR) |
-| 00:06 | **widagda88**: Reindeer Dragon ×16 | **carlosyt_21**: Ride-A-Pet Potion |
+| 00:15 | **abcdfree22**: Halloween Black Mummy Cat (NR), Bobageist (N) | **xRayTheRavenx**: Ride-A-Pet Potion |
+| 00:15 | **5nudkr1m**: Red Squirrel (NFR) | **Ambra0136**: Ride-A-Pet Potion, Fly-A-Pet Potion |
+| 00:15 | **lmaoitsJoseph**: Reindeer Dragon ×12 | **vconfetticake**: Ride-A-Pet Potion |
+| 00:15 | **Itz_irchik2**: Copycat (NFR) ×2, Copycat ×2, Dango Penguins (N) | **moper2112**: Silverback Gorilla (MFR) |
+| 00:15 | **DumbBlocky**: Ride-A-Pet Potion | **Juliangamer1113**: Reindeer Dragon ×18 |
+| 00:15 | **cookies_135790**: Sloth, Count Slothula, Indian Leopard, Skunk | **000200020002TYS**: Ride-A-Pet Potion |
+| 00:15 | **lezete17**: Siamese Cat (NFR), Harp Seal (MFR), Bunny Swirl (M) | **fav300**: Munchkin Cat (MFR) |
+| 00:15 | **malimbs**: Border Collie, Shark Puppy, Fallow Deer (FR), Ring-Tailed Lemur (R), Cerberus (FR), Ride-A-Pet Potion | **AMINO4KA7U**: Strawberry Shortcake Bat Dragon (FR) |
+| 00:15 | **Triftxyy**: Pupcake (M) | **PixiePawsTrade**: Fly-A-Pet Potion ×5 |
+| 00:15 | **Azamiscrt**: Angelic Mistletroll (N) ×14 | **Higher_Tiers**: Ride-A-Pet Potion ×2 |
+| 00:15 | **hellin_flames**: Fennec Fox ×9 | **esmeian12**: Admin Abuse Egg ×9 |
+| 00:15 | **Azamiscrt**: Angelic Mistletroll (N) ×12 | **wlwlovs_77**: Fly-A-Pet Potion |
+| 00:15 | **hellin_flames**: Snow Cat ×9 | **esmeian12**: Admin Abuse Egg ×9 |
+| 00:15 | **hellin_flames**: Bunny ×9 | **esmeian12**: Admin Abuse Egg ×9 |
+| 00:15 | **8cherri**: Owl (FR), Kangaroo (MFR), Chocolate Chip Bat Dragon (FR), Hot Doggo (FR), Kangaroo (R), Ride-A-Pet Potion | **Vipeezzfr**: Giraffe (FR) |
 
-## Elvebredd value changes: 67,726 since 2023-09-16
+## Elvebredd value changes: 67,856 since 2023-09-16
 
 | When (UTC) | Item | Variant | Old | New |
 |---|---|---|---|---|
-| 2026-12-31 22:50 | Aurelicorn | mega fly ride | 206 | 182 |
-| 2026-12-31 22:50 | Aurelicorn | neon fly ride | 50 | 44 |
-| 2026-12-31 22:50 | Aurelicorn | default no potion | 11 | 10 |
-| 2026-12-31 22:50 | Tilcayo | mega fly ride | 148 | 140 |
-| 2026-12-31 22:50 | Tilcayo | neon fly ride | 36 | 34 |
-| 2026-12-31 22:50 | Tilcayo | default no potion | 7.5 | 7 |
-| 2026-12-31 22:50 | Flash Weasel | mega fly ride | 50 | 54 |
-| 2026-12-31 22:50 | Flash Weasel | neon fly ride | 12 | 13 |
-| 2026-12-31 22:50 | Flash Weasel | default no potion | 2.25 | 2.5 |
-| 2026-12-31 22:50 | Haetyphoon | mega fly ride | 48 | 50 |
-| 2026-12-31 22:50 | Haetyphoon | neon fly ride | 11.5 | 12 |
-| 2026-12-31 22:50 | Matcha Cat | mega fly ride | 122 | 130 |
-| 2026-12-31 22:50 | Matcha Cat | neon fly ride | 30 | 32 |
-| 2026-12-31 22:50 | Matcha Cat | default no potion | 6.5 | 7 |
-| 2026-12-31 22:50 | Strawberry Tortle | mega fly ride | 316 | 333 |
+| 2027-01-01 23:59 | Aurelicorn | mega fly ride | 182 | 166 |
+| 2027-01-01 23:59 | Aurelicorn | neon fly ride | 44 | 40 |
+| 2027-01-01 23:59 | Aurelicorn | default no potion | 10 | 9 |
+| 2027-01-01 23:59 | Flash Weasel | mega fly ride | 54 | 58 |
+| 2027-01-01 23:59 | Flash Weasel | neon fly ride | 13 | 14 |
+| 2027-01-01 23:59 | Flash Weasel | default no potion | 2.5 | 2.75 |
+| 2027-01-01 23:59 | Haetyphoon | mega fly ride | 50 | 54 |
+| 2027-01-01 23:59 | Haetyphoon | neon fly ride | 12 | 13 |
+| 2027-01-01 23:59 | Haetyphoon | default no potion | 2.25 | 2.5 |
+| 2027-01-01 23:59 | Matcha Cat | mega fly ride | 130 | 134 |
+| 2027-01-01 23:59 | Matcha Cat | neon fly ride | 32 | 33 |
+| 2027-01-01 23:59 | Matcha Cat | default no potion | 7 | 7.25 |
+| 2027-01-01 23:59 | Strawberry Tortle | mega fly ride | 333 | 342 |
+| 2027-01-01 23:59 | Strawberry Tortle | neon fly ride | 83 | 85 |
+| 2027-01-01 23:59 | Strawberry Tortle | default no potion | 19.5 | 20 |
 
 ## AMVGG value changes: 10,097 since 2026-06-02
 
