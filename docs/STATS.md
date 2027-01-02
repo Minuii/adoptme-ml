@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 14:26 UTC by the scrape workflow._
+_Updated 2027-01-02 14:31 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 14:26 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 76,250 | 2027-01-02T14:25 |
-| elve | 53 | 112,579 | 2027-01-02T14:25 |
+| amvgg | 53 | 76,435 | 2027-01-02T14:31 |
+| elve | 53 | 112,666 | 2027-01-02T14:31 |
 
-## AMVGG completed trades: 265,765 total
+## AMVGG completed trades: 265,813 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,776 |
+| 2027-01-02 | 2,824 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 14:26 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 14:26 | **Azamiscrt**:  | **KinaToons**:  |
-| 14:26 | **maryaltacc_02**:  | **Tal_Kazman**:  |
-| 14:26 | **RoseyFlower173**:  | **Cut_Soyul**:  |
-| 14:26 | **mm2FORever374**:  | **idk2234283**:  |
-| 14:26 | **foreverbelief**:  | **FFGTY_243**:  |
-| 14:26 | **PRODAZA_STARPETS**:  | **PranksterSR**:  |
-| 14:26 | **fluffyunicorns_932**:  | **partynextd1oor**:  |
-| 14:26 | **glormyvoid**:  | **DVSeyb**:  |
-| 14:26 | **Michselel**:  | **shevqn**:  |
-| 14:26 | **deadlylifty**:  | **partynextd1oor**:  |
-| 14:26 | **maxwertaq**:  | **profanenesss**:  |
-| 14:26 | **kach0wya**:  | **dessertsanddrinks**:  |
-| 14:26 | **PrincessA1496**:  | **Buzzy_XDCutie**:  |
-| 14:26 | **AsherUwUCloe**:  | **milka2137396**:  |
-| 14:26 | **Padoudoudou**:  | **melanyiscoollol**:  |
+| 14:31 | **Honeymochi_oo**:  | **Lilsx10x**:  |
+| 14:31 | **qwertsssik**:  | **CAHAROVA33**:  |
+| 14:31 | **yeetimaheadout7**:  | **22veils**:  |
+| 14:31 | **Koshka_Alinka8**:  | **cutetiiii2**:  |
+| 14:31 | **tyviull**:  | **kajaterezka**:  |
+| 14:31 | **wtfasya**:  | **Nick_on1Ipad**:  |
+| 14:31 | **llioed30**:  | **Chocostrawberry258**:  |
+| 14:31 | **sugarbunn3i**:  | **shailalovesjesus**:  |
+| 14:31 | **amxpayt1**:  | **hxcrtw1**:  |
+| 14:31 | **mm2FORever374**:  | **riceb4II**:  |
+| 14:31 | **bytsaremyfavourute**:  | **HannaMontanasing**:  |
+| 14:31 | **leenofrappuccino**:  | **BastiNOVA7**:  |
+| 14:31 | **LizLoves_H**:  | **6767mellstroy67**:  |
+| 14:31 | **Vexvolt12**:  | **thyrrone1**:  |
+| 14:31 | **ExtraAndi_96**:  | **womenben**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
