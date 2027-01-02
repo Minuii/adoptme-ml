@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 05:01 UTC by the scrape workflow._
+_Updated 2027-01-02 05:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 05:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 58,180 | 2027-01-02T05:01 |
-| elve | 53 | 85,790 | 2027-01-02T05:01 |
+| amvgg | 53 | 58,502 | 2027-01-02T05:11 |
+| elve | 53 | 86,439 | 2027-01-02T05:10 |
 
-## AMVGG completed trades: 263,968 total
+## AMVGG completed trades: 264,029 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 979 |
+| 2027-01-02 | 1,040 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 05:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 05:01 | **Obv1emxxvv**: Hot Doggo (MFR), Unicorn Horn, Santa Hat | **megaicyporcupine**: Aurelicorn (MFR), Flamingo (MFR), Hare (MFR) |
-| 05:01 | **Yusracupcakequeen67**: Cow (NFR), Goose (NFR), Siamese Cat | **crimsonggs**: Owl (FR) |
-| 05:01 | **everyoneloveztyler**: Blue Dog, Solaris | **cuentasvacas4**: Unicorn Backpack, Puffin, Spring Bunny Feet, Mighty Haetyphoon Animated Sticker |
-| 05:01 | **ariitzuu**: Candicorn (R), Ice Cream Cone Hat | **VortexKrakenB248**: Unicorn Horn |
-| 05:01 | **arielel_elfirfiicf**: Pig (R), Ride-A-Pet Potion ×6 | **2summ3r**: Albino Monkey (R) |
-| 05:01 | **TvT_Tacos**: Balloon Unicorn (FR), Mini Pig (FR), Cow (FR), Cow (R) | **1Thebigbossboy**: Frost Dragon (FR) |
-| 05:01 | **Xtremepoe**: Tiny Wings, Unicorn Backpack | **savxxkknn**: Tuxedo Cat (MFR) |
-| 05:01 | **c9ien**: Owl (MFR), Cabbit (MFR), Giant Panda, Evil Unicorn (FR), Lion Cub (MFR), Rainbow Maker, Mini Pig (FR), Monkey King, Alpaca, Cow (FR), Crocodile (NFR), Caelum Cervi (NR), Mermicorn (FR), Pelican, Kangaroo, Jellyfish (FR), Sugar Axolotl | **TwistedK1tty**: Shadow Dragon (MFR) |
-| 05:01 | **carlosjarpro**: Strawberry Shortcake Bat Dragon (FR) | **Notfriend2024**: Werewolf (FR), Werewolf (R) ×2, Copycat, Dire Wolf (M), Spring Bunny Hood |
-| 04:56 | **makia34584**: Reindeer Dragon ×16 | **sageslays2009**: Ride-A-Pet Potion |
-| 04:56 | **lo24renzo**: Strawberry Shortcake Bat Dragon (FR), Elephant (FR), Werewolf (FR), Siamese Cat, Munchkin Cat (N), Alley Cat (N), Pig (R), Christmas Pudding Pup (R), Harp Seal (N), Lion Cub, Lamb (R) | **oceanazm**: Parrot (FR) |
-| 04:56 | **CL41RESz**: Cryptid (FR) ×2, Pancake Stack, Bready Necklace, Butter Knife, Chocolate Dutch Guinea Pig, Reindeer | **trertyyuuiiiiuuute**: Owl (FR) |
-| 04:56 | **1LYK4IA**: Ladybug (N) | **castle_1372**: Cake Friend |
-| 04:56 | **1likeappl3ss**: Peppermint Penguin (NFR), Tiny Wings, Propeller Hat, Spring Bunny Nose | **Cinnabunni23**: Goose (NFR) |
-| 04:56 | **rockyrockybocky**: Hare (NR) | **z0mbwi3O**: Hare (R), Chihuahua (MR), Sheeeeep |
+| 05:11 | **adoptmegurl52113**: Ride-A-Pet Potion | **sveonghyeon**: Reindeer Dragon ×16 |
+| 05:11 | **XAxelX88**: Munchkin Cat (NFR), Pancake Stack | **E1IN37852**: Snow Monkey (MFR) |
+| 05:11 | **carlovalencia08**: Crystal Egg ×18 | **miaphbic**: Ride-A-Pet Potion |
+| 05:11 | **frogan55**: African Wild Dog (MR), Many Mackerel (NFR) | **unuunu82**: African Wild Dog (MFR), Alley Cat (MFR) |
+| 05:11 | **frogan55**: Haetae (MFR), Arctic Fox (FR), Polar Bear, Ride-A-Pet Potion | **Adim255**: Cryptid (MFR), Cryptid (NFR), Cryptid (FR), Harp Seal (MFR) |
+| 05:11 | **PracticalChive5077**: Fairy Bat Dragon (FR), Tiny Wings | **ariitzuu**: Unicorn Horn, Unicorn Backpack, Ice Cream Cone Hat |
+| 05:11 | **Whitemen5323**: Cow (R), Cow, Fairy Bat Dragon (FR), Red Dutch Guinea Pig (R) | **Brooklyn_Ohio**: Blazing Lion (FR) |
+| 05:11 | **DuckyMuffinz**: Frosty Glow Mega Neon Paint | **TinyBunnyhere**: Paint Sealer ×15 |
+| 05:11 | **XzStarry4AKnightpAGh**: Kiwi Kiwi ×4 | **Yiju0225**: Ride-A-Pet Potion |
+| 05:11 | **sakuraplays_beanie**: Arctic Fox, Owlbear, Fly-A-Pet Potion, Ride-A-Pet Potion, Unicorn ×2 | **Mimisette**: Elephant (FR) |
+| 05:11 | **frankiex804**: Reindeer Dragon ×16 | **0n1yAlaina**: Ride-A-Pet Potion, Cracked Egg ×5 |
+| 05:11 | **frankiex804**: Reindeer Dragon ×16 | **kxrinavsp**: Ride-A-Pet Potion, Cracked Egg ×3 |
+| 05:11 | **Ryoko_TheS1lly**: Alpaca, Ride-A-Pet Potion ×3 | **2raw2eat**: Goose |
+| 05:11 | **yun4xss**: Peppermint Penguin (MFR), Siamese Cat | **yeyi_12331**: Frost Dragon (FR) |
+| 05:11 | **Banana60986alt**: Cabbit (R), Munchkin Cat (N) | **ehdrea**: Hedgehog (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
