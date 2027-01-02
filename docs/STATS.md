@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 15:46 UTC by the scrape workflow._
+_Updated 2027-01-02 15:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 15:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 78,994 | 2027-01-02T15:45 |
-| elve | 53 | 116,343 | 2027-01-02T15:46 |
+| amvgg | 53 | 79,345 | 2027-01-02T15:56 |
+| elve | 53 | 117,068 | 2027-01-02T15:55 |
 
-## AMVGG completed trades: 266,125 total
+## AMVGG completed trades: 266,189 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,136 |
+| 2027-01-02 | 3,200 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 15:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 15:45 | **Irewuisz**:  | **ljwempire777**:  |
-| 15:45 | **sought_aft3r**:  | **Mx1shu**:  |
-| 15:45 | **ttripside**:  | **Nastikstanos_2018**:  |
-| 15:45 | **lxcvies**:  | **puppiesxpawws**:  |
-| 15:45 | **Flyjenta**:  | **HOCOKKU**:  |
-| 15:45 | **NastyaCat_Play2**:  | **itsxcuties**:  |
-| 15:45 | **Fan_iNoobasya**:  | **EHSTASAMKAS**:  |
-| 15:45 | **henrissy0**:  | **Treat1trynew**:  |
-| 15:45 | **Autumnisacutie123**:  | **khanm22422**:  |
-| 15:45 | **ziadpro65**:  | **17bxnjiitaaa**:  |
-| 15:45 | **xRayTheRavenx**:  | **4ngxl_4195**:  |
-| 15:45 | **gavinmrgoon**:  | **mwafullyy**:  |
-| 15:45 | **Alison_3422**:  | **Dreamerphoenix**:  |
-| 15:45 | **skibidiiatsushi**:  | **Alison_3422**:  |
-| 15:45 | **Brxtvnny**:  | **Alison_3422**:  |
+| 15:56 | **syavcas**:  | **Jasmyne_viviam**:  |
+| 15:56 | **CAXAPOK_MILK777**:  | **colopokcemon**:  |
+| 15:56 | **cuteleth24**:  | **Scarybigbearr**:  |
+| 15:56 | **UULIXA42**:  | **koraaa43**:  |
+| 15:56 | **rostyslavpro666**:  | **f4nolian**:  |
+| 15:56 | **alixx_vas**:  | **shamisenwai**:  |
+| 15:56 | **LudaHaZabiv**:  | **Jesse129204**:  |
+| 15:56 | **oda_dozaa037**:  | **llioed30**:  |
+| 15:56 | **Vallriena**:  | **SlowManufacturer4061**:  |
+| 15:56 | **Feni_doberkon**:  | **khiaragocong12**:  |
+| 15:56 | **Special_Foxi**:  | **kfyhdr**:  |
+| 15:56 | **Gluminnn**:  | **FrostyPlays335**:  |
+| 15:56 | **ii_quq**:  | **Diamsxkinskie123**:  |
+| 15:56 | **na1s3_31**:  | **Zeus_19165**:  |
+| 15:56 | **lady_black13x**:  | **Z1NCHES**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
