@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 07:46 UTC by the scrape workflow._
+_Updated 2027-01-02 07:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 07:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 63,393 | 2027-01-02T07:45 |
-| elve | 53 | 94,020 | 2027-01-02T07:46 |
+| amvgg | 53 | 63,695 | 2027-01-02T07:56 |
+| elve | 53 | 94,622 | 2027-01-02T07:55 |
 
-## AMVGG completed trades: 264,458 total
+## AMVGG completed trades: 264,498 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,469 |
+| 2027-01-02 | 1,509 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 07:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 07:45 | **Usudidksk**: Reindeer (MFR), Tiny Wings, Spring Bunny Hood, Fly-A-Pet Potion, Ride-A-Pet Potion ×2 | **KinaToons**: Mermicorn |
-| 07:45 | **robloxminecraft2552**: Snowshoe Hare ×5 | **c4tGVRL_p**: Cattuccino |
-| 07:45 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **c4tGVRL_p**: Ride-A-Pet Potion |
-| 07:45 | **leniel266**: Ribbon Seal (M), Red Panda (M), Goldhorn, Classic Trade Stand, Black Rhino, Parakeet, Poodle, Teddy Bear Friend | **Ifs418**: Fly-A-Pet Potion, Ride-A-Pet Potion |
-| 07:45 | **ZapotLuckya1364**: Snowshoe Hare (M) ×18 | **camiilita_7w7**: Aurelicorn |
-| 07:45 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **PokeNinna**: Ride-A-Pet Potion, Cracked Egg |
-| 07:45 | **ZapotLuckya1364**: Snowshoe Hare (M) ×18 | **add_itspartytime097**: Strawberry Hatchlings |
-| 07:45 | **Zuminkikiki**: Fly-A-Pet Potion | **iq0twix**: Waffle Wyrm (M) |
-| 07:45 | **mwafullyy**: Chocolate Chip Bat Dragon (FR), Harp Seal, Ride-A-Pet Potion ×4 | **Korea_minsungs**: Strawberry Shortcake Bat Dragon (FR) |
-| 07:45 | **drea_1992**: Cattuccino (M) | **vlv_var1kiz1488868**: Snowshoe Hare (M) ×2 |
-| 07:45 | **Slushyunicorn0**: Cryptid (FR), Bush Elephant (NFR), Diamond Butterfly (FR), Jellyfish (MFR), Unicorn Horn | **alaa2prettyy**: Sugar Glider (MFR) |
-| 07:45 | **ysaazik_0**: Pig (FR), Spring Bunny Hood | **Karamellka497**: Strawberry Tortle |
-| 07:45 | **DXNIEL_VT2**: Magic House Door, Classic Trade Stand, Gumball Caterpillar (M) | **Itz_CoffeeMochi**: Black Scooter |
-| 07:45 | **luuuuker1**: Parrot (FR) | **sheistherealqueen7**: Balloon Unicorn (FR), Fly-A-Pet Potion ×2, Ride-A-Pet Potion ×3 |
-| 07:45 | **linksss12401**: Chameleon ×4 | **Za_Zizi**: Fly-A-Pet Potion |
+| 07:56 | **cwutiiestars**: Unicorn Ducky (M) | **IIIJavixIII**: Reindeer Dragon ×6 |
+| 07:56 | **ivyanna303**: Alpaca (R) | **q7ulv**: Shark Puppy (R), Siamese Cat |
+| 07:56 | **Zombie201597**: Werewolf (R) | **kennybear143**: Aestus (NFR), Ride-A-Pet Potion |
+| 07:56 | **bl00Dsp11t**: Holly Moth ×16 | **cutykitty0521**: Holly Moth (M) |
+| 07:56 | **U_sulla**: Ride-A-Pet Potion ×3 | **qlltm**: Woodpecker (M) |
+| 07:56 | **lumenscents**: Crow (FR) | **kaylamicmi**: Shark Puppy (MFR), 2022 Birthday Party Horn, Toaster Hat |
+| 07:56 | **terribleteddyy**: Harp Seal (NR), Harp Seal (N), Ride-A-Pet Potion ×7 | **melv0nn**: Border Collie (R), Bready Necklace |
+| 07:56 | **Thorniquelis**: Ride-A-Pet Potion | **vlv_var1kiz1488868**: Snowshoe Hare (M) ×2 |
+| 07:56 | **ziasantos12**: Munchkin Cat (NR), Amami Rabbit (N) | **vcti05**: Harp Seal (MR), Christmas Pudding Pup (NR) |
+| 07:56 | **02_Hxl**: Kangaroo (FR) | **avery_slayseveryday**: Ride-A-Pet Potion ×14, Fly-A-Pet Potion ×4 |
+| 07:56 | **SeanThePrawn99**: Mini Pig (FR) | **catbonbon23**: Arctic Reindeer (FR) |
+| 07:56 | **C2222BA**: Ride-A-Pet Potion ×8, Gemstone Egg | **ItsxCloud5**: Aurelicorn |
+| 07:56 | **zeejnaa**: Strawberry Tortle (NR), Cow (FR), Ice Cream Hermit Crab (NFR) | **Hikonik**: Buzzing Honeypot Hat |
+| 07:56 | **SonyaEvelina**: Otter (N), Mouse (N), Garden Snake (N), Galapagos Sea Lion (N) ×2, Ant (N), Black Tiger (M), Clumpty (N) | **the3reveng**: Ride-A-Pet Potion |
+| 07:56 | **isabella68078**: Evil Unicorn, Ride-A-Pet Potion | **Sadochok_456**: Evil Unicorn (FR) |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
