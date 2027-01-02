@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 14:01 UTC by the scrape workflow._
+_Updated 2027-01-02 14:11 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 14:01 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 75,446 | 2027-01-02T14:01 |
-| elve | 53 | 111,251 | 2027-01-02T14:01 |
+| amvgg | 53 | 75,768 | 2027-01-02T14:11 |
+| elve | 53 | 111,909 | 2027-01-02T14:11 |
 
-## AMVGG completed trades: 265,677 total
+## AMVGG completed trades: 265,732 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,688 |
+| 2027-01-02 | 2,743 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 14:01 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 13:56 | **xxvxvxvxxvxvxxvxx**:  | **Alt_Accluv2**:  |
-| 13:56 | **Elijah7267**:  | **dannysniche**:  |
-| 13:56 | **Inganta07**:  | **luciano230409**:  |
-| 13:56 | **caxarok_ponosik52**:  | **LIAXMLV**:  |
-| 13:56 | **xaoichaanx**:  | **vespersil**:  |
-| 13:56 | **dishmala**:  | **rip_indra12345678912**:  |
-| 13:51 | **TMDung20**:  | **jannat_etoile**:  |
-| 13:51 | **Gigi_g4mer05**:  | **PhD_Morpheus**:  |
-| 13:51 | **cutebride2**:  | **00cute_froggy00**:  |
-| 13:51 | **xjvlq**:  | **yeetimaheadout7**:  |
-| 13:51 | **tessadegroot2009**:  | **lushlyr**:  |
-| 13:51 | **GVORqW**:  | **wraithstorm2010yt**:  |
-| 13:51 | **Catcik_UA**:  | **viksueps**:  |
-| 13:51 | **Rd2wmo0n**:  | **Dollycup23**:  |
-| 13:51 | **Ethtown123**:  | **Fedukova777**:  |
+| 14:11 | **0arigamer**:  | **lokicanpi3**:  |
+| 14:11 | **safiqa99**:  | **DontCallMe2nd**:  |
+| 14:11 | **skyeeeeeeeee_999**:  | **immimi36**:  |
+| 14:11 | **RajaJawa0404**:  | **XAxelX88**:  |
+| 14:11 | **RajaJawa0404**:  | **axsrepis1999**:  |
+| 14:11 | **Hastaha4**:  | **RajaJawa0404**:  |
+| 14:11 | **Zuminkikiki**:  | **Lee_sonhe**:  |
+| 14:11 | **NURSAUKZ**:  | **keiy_rblx**:  |
+| 14:11 | **fIuorines**:  | **method611491**:  |
+| 14:11 | **Kotik_22822883**:  | **4lxnii**:  |
+| 14:11 | **Koshka_Alinka8**:  | **bloodymedsss**:  |
+| 14:11 | **Desired_Us3rn4m3**:  | **Sukuna_14330**:  |
+| 14:06 | **th_ughtful**:  | **clarspry**:  |
+| 14:06 | **hmmhh8**:  | **Xxkitkat06**:  |
+| 14:06 | **Mjames_2010**:  | **loafactory**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
