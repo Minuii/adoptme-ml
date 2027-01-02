@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 12:31 UTC by the scrape workflow._
+_Updated 2027-01-02 12:41 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 12:31 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 72,460 | 2027-01-02T12:30 |
-| elve | 53 | 107,060 | 2027-01-02T12:31 |
+| amvgg | 53 | 72,779 | 2027-01-02T12:41 |
+| elve | 53 | 107,698 | 2027-01-02T12:40 |
 
-## AMVGG completed trades: 265,386 total
+## AMVGG completed trades: 265,412 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 2,397 |
+| 2027-01-02 | 2,423 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 12:31 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 12:30 | **FIRSTGERA**:  | **Japvaxx**:  |
-| 12:30 | **09tz7**:  | **priwinxqq**:  |
-| 12:30 | **Dihg1tal**:  | **Zeshot_07**:  |
-| 12:30 | **09tz7**:  | **1_1cray**:  |
-| 12:30 | **Sonya_idkpon**:  | **Lolaa_chn**:  |
-| 12:30 | **YuriHere2**:  | **anutik_awesome**:  |
-| 12:30 | **itsByte_hunter73**:  | **AHMEDFIROS**:  |
-| 12:30 | **Traderie_Acc200**:  | **Abvisse**:  |
-| 12:30 | **undetected_shade**:  | **Sully_Buster**:  |
-| 12:30 | **Lxdyxx**:  | **Sully_Buster**:  |
-| 12:30 | **5nudkr1m**:  | **qwerty_67v1**:  |
-| 12:30 | **awrarii**:  | **CEMEH_HOCKOB**:  |
-| 12:30 | **KOqin10**:  | **wraithstorm2010yt**:  |
-| 12:30 | **Gamerqueen1255**:  | **UULIXA42**:  |
-| 12:30 | **BerryClownSoda**:  | **divineproblem**:  |
+| 12:41 | **itzymah**:  | **XSad_CharaX**:  |
+| 12:41 | **Juliangamer1113**:  | **aoqweza**:  |
+| 12:41 | **cmk9915**:  | **Juliangamer1113**:  |
+| 12:41 | **L17LYR0S3**:  | **Xireyaa**:  |
+| 12:41 | **sincasts**:  | **venvoker**:  |
+| 12:41 | **Azamiscrt**:  | **Icerbx_05**:  |
+| 12:41 | **deadlylifty**:  | **Saikkis39**:  |
+| 12:41 | **muniradypa**:  | **Kitty_1b**:  |
+| 12:41 | **WhiteShadow8645**:  | **Kumpexa**:  |
+| 12:41 | **keisha_123654**:  | **alexceuuuu_777**:  |
+| 12:41 | **TheTrollerEvie_xx**:  | **Qliteuuy**:  |
+| 12:41 | **Gamerqueen1255**:  | **shopkwtn**:  |
+| 12:36 | **ChesseIsYourFriend**:  | **albina_52uwu**:  |
+| 12:36 | **DumbBlocky**:  | **loafactory**:  |
+| 12:36 | **shindti**:  | **yuujchaan**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
