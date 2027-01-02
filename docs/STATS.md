@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 17:11 UTC by the scrape workflow._
+_Updated 2027-01-02 17:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 17:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 81,981 | 2027-01-02T17:11 |
-| elve | 53 | 120,873 | 2027-01-02T17:10 |
+| amvgg | 53 | 82,125 | 2027-01-02T17:15 |
+| elve | 53 | 120,901 | 2027-01-02T17:15 |
 
-## AMVGG completed trades: 266,566 total
+## AMVGG completed trades: 266,574 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 3,577 |
+| 2027-01-02 | 3,585 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,14 @@ _Updated 2027-01-02 17:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 17:15 | **jugandoconwillitus**:  | **melinaftu**:  |
+| 17:15 | **HOSLLERniki**:  | **Lian_Lummi**:  |
+| 17:15 | **avishley1536**:  | **knownsapph1re**:  |
+| 17:15 | **Sotoxzzz01**:  | **thxrcute**:  |
+| 17:15 | **dwollfiedsnek**:  | **Skz_bts176**:  |
+| 17:15 | **dudakwai244**:  | **NOBIIIEEE11**:  |
+| 17:15 | **prun_es**:  | **NOBIIIEEE11**:  |
+| 17:15 | **Dogs3674**:  | **Dlemma78**:  |
 | 17:11 | **sss0und**:  | **pudimd_echocolate**:  |
 | 17:11 | **Opalbine12345**:  | **Regrowi**:  |
 | 17:11 | **cutezxnat**:  | **Valenchdd2**:  |
@@ -46,14 +54,6 @@ _Updated 2027-01-02 17:11 UTC by the scrape workflow._
 | 17:11 | **ghxstlillies**:  | **foreverredsox1**:  |
 | 17:11 | **itsGabriel_lucky682**:  | **1nickibella1**:  |
 | 17:11 | **kiraaqqw**:  | **TrustbotMM2784**:  |
-| 17:11 | **KotMonster7**:  | **silly_goose12197**:  |
-| 17:11 | **I1Brian1I**:  | **deidara_saijo28**:  |
-| 17:11 | **dopojdho1234**:  | **Bell_09199**:  |
-| 17:11 | **sleepin9irl**:  | **artemihhx**:  |
-| 17:06 | **t0ri1xxil3**:  | **Bluberry040**:  |
-| 17:06 | **adoptme_puncepai**:  | **bisogoj**:  |
-| 17:06 | **nnoixz**:  | **babykosikulot1122**:  |
-| 17:06 | **XPrettyGAL20**:  | **Kerim2010game**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
