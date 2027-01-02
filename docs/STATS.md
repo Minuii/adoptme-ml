@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 08:11 UTC by the scrape workflow._
+_Updated 2027-01-02 08:16 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 08:11 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 64,173 | 2027-01-02T08:11 |
-| elve | 53 | 95,325 | 2027-01-02T08:10 |
+| amvgg | 53 | 64,313 | 2027-01-02T08:15 |
+| elve | 53 | 95,351 | 2027-01-02T08:16 |
 
-## AMVGG completed trades: 264,531 total
+## AMVGG completed trades: 264,550 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 1,542 |
+| 2027-01-02 | 1,561 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,21 +39,21 @@ _Updated 2027-01-02 08:11 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 08:11 | **muniradypa**:  | **eniaska_4**:  |
-| 08:11 | **taburetkablo**:  | **Pookiewookiebbg4**:  |
-| 08:11 | **Sp01l_M1lk**:  | **chuchuontopfr**:  |
-| 08:11 | **Xofrog00X**:  | **08catman07**:  |
-| 08:11 | **xRayTheRavenx**:  | **08catman07**:  |
-| 08:11 | **ZapotLuckya1364**:  | **08catman07**:  |
-| 08:11 | **Shqmpraises**:  | **pecrylover123**:  |
-| 08:11 | **pacetes41**:  | **dulzvra**:  |
-| 08:11 | **Mimi_gamerw**:  | **LIKAN_0410**:  |
-| 08:11 | **wiixiq0**:  | **rhdsfgdhdd**:  |
-| 08:11 | **Doory_Dolly**:  | **lamurrrrka**:  |
-| 08:11 | **Pegasus16gamer**:  | **llioed30**:  |
-| 08:11 | **The_WindowCleaner**:  | **LeviSquad2009**:  |
-| 08:11 | **Drkitkat79**:  | **z1_u1**:  |
-| 08:11 | **knaf_198**:  | **yeyey66hevj**:  |
+| 08:15 | **Barrdiganggg**:  | **LIKAN_0410**:  |
+| 08:15 | **all_mylife6**:  | **roykingoftheworld**:  |
+| 08:15 | **clalouetciedh**:  | **brothaimtough2**:  |
+| 08:15 | **V1RTU3LL0**:  | **Tree092109**:  |
+| 08:15 | **FedoraQuins**:  | **llioed30**:  |
+| 08:15 | **AshNeedsTheHolyWater**:  | **Lil1chka1**:  |
+| 08:15 | **bbddppo78**:  | **Pookiewookiebbg4**:  |
+| 08:15 | **lonay4**:  | **awepolarbear**:  |
+| 08:15 | **idfjhfks_7**:  | **luuuuker1**:  |
+| 08:15 | **Japvaxx**:  | **NEZZAandVANESSA**:  |
+| 08:15 | **IMAO_Kiy23ALT**:  | **uqxiyeol**:  |
+| 08:15 | **roykingoftheworld**:  | **amvggholder**:  |
+| 08:15 | **Kereeska_1**:  | **rhdsfgdhdd**:  |
+| 08:15 | **roxceie**:  | **Noyougun9**:  |
+| 08:15 | **xNEWPERSPECTIVEx**:  | **21kStock**:  |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
