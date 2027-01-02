@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-01 23:56 UTC by the scrape workflow._
+_Updated 2027-01-02 00:01 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,13 +13,14 @@ _Updated 2027-01-01 23:56 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 52 | 93,017 | 2027-01-01T23:56 |
-| elve | 52 | 136,470 | 2027-01-01T23:55 |
+| amvgg | 53 | 47,347 | 2027-01-02T00:01 |
+| elve | 53 | 70,147 | 2027-01-02T00:01 |
 
-## AMVGG completed trades: 262,989 total
+## AMVGG completed trades: 263,006 total
 
 | Day (UTC) | Trades |
 |---|---|
+| 2027-01-02 | 17 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -33,27 +34,26 @@ _Updated 2027-01-01 23:56 UTC by the scrape workflow._
 | 2026-12-22 | 5,201 |
 | 2026-12-21 | 5,351 |
 | 2026-12-20 | 6,307 |
-| 2026-12-19 | 6,357 |
 
 ### Latest 15
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
-| 23:56 | **artemihhx**: Shark Puppy (R), Ride-A-Pet Potion ×2 | **omachitp**: Rain Cloud Hat |
-| 23:56 | **Shyb_0y**: Dalmatian (FR), Turtle, Meerkat (NR) | **y_fluttershy**: Evil Unicorn (FR) |
-| 23:56 | **R_mane444**: Ride-A-Pet Potion ×11 | **yesterboni0**: Fly-A-Pet Potion ×6 |
-| 23:56 | **blushbyelle**: Turtle (NFR) | **lazavolimacke**: Goose (FR) |
-| 23:56 | **lol_662720**: Aviator Hat, Pink Instant Camera, Blue Butterfly (N), Little Lamb (N), Oakee Knight, Tasmanian Tiger | **Godlylegends12**: Ride-A-Pet Potion |
-| 23:51 | **beyondmygrasp**: Blazing Lion (FR) ×3, Turtle (FR), Frostbite Bear (NR) | **JV101111G**: Blazing Lion (NFR) |
-| 23:51 | **polina_miskaa**: Elephant (FR) ×2, Candicorn (R), Turtle (R), Siamese Cat (FR), Munchkin Cat (FR), Pig (FR), Arctic Fox (R) ×2 | **Lda280**: Crow (FR) |
-| 23:51 | **michu23angmk**: Gemstone Egg, Reindeer Dragon ×6, Dragon | **SKZ143_Quokka**: Ride-A-Pet Potion |
-| 23:51 | **aksenav20000**: Purrowl ×3 | **Brxtvnny**: Retired Egg ×10 |
-| 23:51 | **VolkzIoI**: Crow (NFR), Frost Dragon (FR), Chocolate Chip Bat Dragon (MFR), Cow (FR) ×2 | **ise_0889**: Shadow Dragon (NFR) |
-| 23:51 | **LilacxxC4ts**: Evil Unicorn (NFR), Dalmatian (FR), Cabbit (R), Cabbit, Flamingo (FR), Arctic Fox, Turtle (FR), Fairy Bat Dragon (NFR), Goose (NFR), Frosty Glow Mega Neon Paint, Halloween Slime Mega Neon Paint, Tropical Surge Mega Neon Paint, Velvet Fuchsia Mega Neon Paint, Amethyst Skies Mega Neon Paint, Electric Tide Mega Neon Paint, Candy Flare Mega Neon Paint | **Mhtrading**: Balloon Unicorn (NFR) |
-| 23:51 | **Challenge1_12**: Crimson Cape ×2 | **katiiiiiii638487547**: Retired Egg ×2 |
-| 23:51 | **monte_mt3OwO**: Kid Goat (M) | **EmmaBaker7856**:  |
-| 23:51 | **bincujuli**: Dalmatian (FR) | **incursura**: Goose (R), Crocodile (R), Ride-A-Pet Potion ×2 |
-| 23:51 | **5nudkr1m**: Goldhorn (FR) | **wlwlovs_77**: Fly-A-Pet Potion |
+| 00:01 | **MinnieAndYouu**: Cow (MFR), Goat (MFR), African Wild Dog, Royal Corgi (M), 2022 Birthday Party Horn | **Cxydznn**: Dalmatian (MFR) |
+| 00:01 | **zpro_jumpeur**: Holly Moth (M) ×18 | **LK_ittykat**: Aurelicorn |
+| 00:01 | **Henryleal212212**: Evil Unicorn (FR), Dalmatian (FR) | **GONEP12Y**: Giant Panda (FR), Arctic Fox (R) |
+| 00:01 | **iiEvenstar**: Matcha Cat, Ride-A-Pet Potion ×2 | **unfeltfog**: Eggnog Dog (MR) |
+| 00:01 | **clalouetciedh**: Ezo Flying Squirrel ×18 | **XPompom_blossomX**: Ride-A-Pet Potion |
+| 00:01 | **pagergamer123**: Ride-A-Pet Potion, Cracked Egg | **Juliangamer1113**: Reindeer Dragon ×18 |
+| 00:01 | **iiEvenstar**: Shark Puppy, Irish Water Spaniel | **Sillyseal_026**: German Shepherd (M) |
+| 00:01 | **Lelouchsbf**: Husky (N), French Bulldog (N), Red Dutch Guinea Pig, Ride-A-Pet Potion, Fly-A-Pet Potion | **C0PHYAK**: Munchkin Cat |
+| 00:01 | **swimmbesucces**: Albino Monkey | **doluvie**: Border Collie (FR) |
+| 00:01 | **sonya_hello1230**: Hooray, Boohoo, Salamander, Ostrich, Thorny Devil, Angler Fish, Halloween Blue Scorpion, Santasquatch | **MegaPoslaTV**: Ride-A-Pet Potion |
+| 00:01 | **sickfates**: Turtle (NFR), Golden Lettuce, Ride-A-Pet Potion | **PeacefulJoys**: Goat (NR), Unicorn Horn |
+| 00:01 | **5nudkr1m**: Pirate Hermit Crab (R), Giant Black Scarab (R) | **wlwlovs_77**: Fly-A-Pet Potion |
+| 00:01 | **5nudkr1m**: Husky | **wlwlovs_77**: Fly-A-Pet Potion |
+| 00:01 | **Zombie_8803**: Fly-A-Pet Potion ×2, Pet Handler Pro Certificate, Ride-A-Pet Potion | **CYB3R_S0ULZZZ**: Cerberus (NFR) |
+| 00:01 | **luvliehanni**: Snowshoe Hare (M) ×2 | **wlwlovs_77**: Fly-A-Pet Potion |
 
 ## Elvebredd value changes: 67,726 since 2023-09-16
 
