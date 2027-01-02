@@ -1,6 +1,6 @@
 # Collected data
 
-_Updated 2027-01-02 04:46 UTC by the scrape workflow._
+_Updated 2027-01-02 04:56 UTC by the scrape workflow._
 
 ## Value snapshots
 
@@ -13,14 +13,14 @@ _Updated 2027-01-02 04:46 UTC by the scrape workflow._
 
 | Source | Days | Offers today + yesterday | Newest offer |
 |---|---|---|---|
-| amvgg | 53 | 57,689 | 2027-01-02T04:45 |
-| elve | 53 | 85,016 | 2027-01-02T04:46 |
+| amvgg | 53 | 57,999 | 2027-01-02T04:56 |
+| elve | 53 | 85,724 | 2027-01-02T04:55 |
 
-## AMVGG completed trades: 263,952 total
+## AMVGG completed trades: 263,959 total
 
 | Day (UTC) | Trades |
 |---|---|
-| 2027-01-02 | 963 |
+| 2027-01-02 | 970 |
 | 2027-01-01 | 4,851 |
 | 2026-12-31 | 4,511 |
 | 2026-12-30 | 5,503 |
@@ -39,6 +39,13 @@ _Updated 2027-01-02 04:46 UTC by the scrape workflow._
 
 | Seen (UTC) | Side A | Side B |
 |---|---|---|
+| 04:56 | **makia34584**: Reindeer Dragon ×16 | **sageslays2009**: Ride-A-Pet Potion |
+| 04:56 | **lo24renzo**: Strawberry Shortcake Bat Dragon (FR), Elephant (FR), Werewolf (FR), Siamese Cat, Munchkin Cat (N), Alley Cat (N), Pig (R), Christmas Pudding Pup (R), Harp Seal (N), Lion Cub, Lamb (R) | **oceanazm**: Parrot (FR) |
+| 04:56 | **CL41RESz**: Cryptid (FR) ×2, Pancake Stack, Bready Necklace, Butter Knife, Chocolate Dutch Guinea Pig, Reindeer | **trertyyuuiiiiuuute**: Owl (FR) |
+| 04:56 | **1LYK4IA**: Ladybug (N) | **castle_1372**: Cake Friend |
+| 04:56 | **1likeappl3ss**: Peppermint Penguin (NFR), Tiny Wings, Propeller Hat, Spring Bunny Nose | **Cinnabunni23**: Goose (NFR) |
+| 04:56 | **rockyrockybocky**: Hare (NR) | **z0mbwi3O**: Hare (R), Chihuahua (MR), Sheeeeep |
+| 04:56 | **ecsatiic**: Haetae (NFR), Balloon Unicorn (FR), Chocolate Chip Bat Dragon (FR) | **BaconManBest128**: Cryptid (NFR) ×2 |
 | 04:45 | **silly_goose12197**: Ride-A-Pet Potion ×6 | **Xxsunflower_watherxX**: Fly-A-Pet Potion ×3 |
 | 04:45 | **tarrace_house**: Rubber Ducky Box ×18 | **poteryalakk_denchick**: Ride-A-Pet Potion |
 | 04:45 | **PARAZITKA14888**: Ride-A-Pet Potion | **Diana6252**: River, Pistachio |
@@ -47,13 +54,6 @@ _Updated 2027-01-02 04:46 UTC by the scrape workflow._
 | 04:45 | **sveonghyeon**: Reindeer Dragon ×17, Royal Egg | **3vekz**: Ride-A-Pet Potion |
 | 04:45 | **Yiju0225**: Glacier Kitsune | **CuentaFake_84**: Ride-A-Pet Potion ×3 |
 | 04:45 | **rastafarismo10**: Aurelicorn (NFR), Ram (NFR), Harp Seal (MFR), Candicorn (FR) ×3, Strawberry Hatchlings ×5, Strawberry Hatchlings (R), Chihuahua (M), Fly-A-Pet Potion, Ride-A-Pet Potion | **mewcin**: Owl (FR) |
-| 04:45 | **sought_aft3r**: Sheeeeep (MFR), Unicorn Horn, Fly-A-Pet Potion, Sea Turtle (M), Ghost (M), Silly Duck, Ride-A-Pet Potion | **Urf4v_earthling**: Mini Pig (NFR) |
-| 04:45 | **E_mmaCrystal3004**: Ride-A-Pet Potion ×3 | **c4tissi**: Pupcake (NR) |
-| 04:45 | **Iaeko**: Cotton Candy Hat | **toegang3**: Ride-A-Pet Potion |
-| 04:45 | **0jovan01**: Aurelicorn (R), Wing Trunk Car | **A78_J**: Strawberry Hatchlings (R) |
-| 04:45 | **shailalovesjesus**: Chocolate Dutch Guinea Pig, Peacock | **pyonyo1130**: Ride-A-Pet Potion ×2 |
-| 04:45 | **codasty15**: Strawberry Hatchlings (FR), Froggy Stroller | **Anxiety20067**: Ride-A-Pet Potion ×9 |
-| 04:45 | **cwutiiestars**: Red Panda Ducky (M) | **JewelledHeart**: Reindeer Dragon ×4 |
 
 ## Elvebredd value changes: 67,856 since 2023-09-16
 
